@@ -1,6 +1,6 @@
 /*
  * Copyright (c) [2004-2014] Novell, Inc.
- * Copyright (c) [2017-2023] SUSE LLC
+ * Copyright (c) [2017-2026] SUSE LLC
  *
  * All Rights Reserved.
  *
@@ -29,6 +29,7 @@
 #include "storage/Utils/StorageDefines.h"
 #include "storage/Utils/SystemCmd.h"
 #include "storage/Utils/StorageTmpl.h"
+#include "storage/Utils/Format.h"
 
 
 namespace storage
@@ -76,6 +77,19 @@ namespace storage
 		if (level == MdLevel::UNKNOWN)
 		    y2war("unknown raid type " << value1);
 	    }
+	    else if (key1 == "MD_NAME")
+	    {
+		// Only for version-1 superblocks. The homehost is the part before
+		// ':'. But mdadm allows to set a homehost with an ':' although hostnames
+		// are in general not allows to contain ':'. Also see bnc#1297371. No way
+		// to do this entirely correct.
+
+		string::size_type pos = value1.find(':');
+		if (pos != string::npos)
+		    homehost = value1.substr(0, pos);
+		else
+		    y2err("missing ':' in MD_NAME '" << value1 << '\'');
+	    }
 	    else if (boost::starts_with(key1, "MD_DEVICE_") && boost::ends_with(key1, "_DEV"))
 	    {
 		// Check if the line is a MD_DEVICE_xxx_DEV line and
@@ -103,9 +117,16 @@ namespace storage
     std::ostream&
     operator<<(std::ostream& s, const CmdMdadmDetail& cmd_mdadm_detail)
     {
-	s << "device:" << cmd_mdadm_detail.device << " uuid:" << cmd_mdadm_detail.uuid << " devname:"
-	  << cmd_mdadm_detail.devname << " metadata:" << cmd_mdadm_detail.metadata << " level:"
-	  << toString(cmd_mdadm_detail.level) << " roles:" << cmd_mdadm_detail.roles << '\n';
+	s << "device:" << cmd_mdadm_detail.device << " uuid:" << cmd_mdadm_detail.uuid;
+
+	if (!cmd_mdadm_detail.devname.empty())
+	    s << " devname:" << cmd_mdadm_detail.devname;
+
+	if (!cmd_mdadm_detail.homehost.empty())
+	    s << " homehost:" << cmd_mdadm_detail.homehost;
+
+	s << " metadata:" << cmd_mdadm_detail.metadata << " level:" << toString(cmd_mdadm_detail.level)
+	  << " roles:" << cmd_mdadm_detail.roles << '\n';
 
 	return s;
     }

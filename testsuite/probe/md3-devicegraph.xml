@@ -53,6 +53,7 @@
       <md-level>RAID0</md-level>
       <chunk-size>524288</chunk-size>
       <uuid>5d1cea4b:8d7dfcb2:3380fe48:b1934d2a</uuid>
+      <homehost>e146</homehost>
       <metadata>1.2</metadata>
       <in-etc-mdadm>false</in-etc-mdadm>
     </Md>
@@ -73,6 +74,7 @@
       <md-level>RAID0</md-level>
       <chunk-size>524288</chunk-size>
       <uuid>529c9212:439ae1e7:54ce8595:19604ae5</uuid>
+      <homehost>e146</homehost>
       <metadata>1.2</metadata>
       <in-etc-mdadm>false</in-etc-mdadm>
     </Md>
@@ -93,6 +95,7 @@
       <md-level>RAID0</md-level>
       <chunk-size>524288</chunk-size>
       <uuid>3615d8bc:263fad71:78782364:ddf8dd58</uuid>
+      <homehost>e146</homehost>
       <metadata>1.2</metadata>
       <in-etc-mdadm>false</in-etc-mdadm>
     </Md>
@@ -113,6 +116,7 @@
       <md-level>RAID0</md-level>
       <chunk-size>524288</chunk-size>
       <uuid>04ac694a:d5170a17:75bf9d81:6ec1f71f</uuid>
+      <homehost>e146</homehost>
       <metadata>1.2</metadata>
       <in-etc-mdadm>false</in-etc-mdadm>
     </Md>
@@ -133,6 +137,7 @@
       <md-level>RAID0</md-level>
       <chunk-size>524288</chunk-size>
       <uuid>d18642aa:6cec3364:52da8d3b:e6229373</uuid>
+      <homehost>e146</homehost>
       <metadata>1.2</metadata>
       <in-etc-mdadm>false</in-etc-mdadm>
     </Md>
@@ -153,6 +158,7 @@
       <md-level>RAID0</md-level>
       <chunk-size>524288</chunk-size>
       <uuid>0ea71d45:8bed4762:7e2112f0:67d0a563</uuid>
+      <homehost>e146</homehost>
       <metadata>1.2</metadata>
       <in-etc-mdadm>false</in-etc-mdadm>
     </Md>

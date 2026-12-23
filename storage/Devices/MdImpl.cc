@@ -1,6 +1,6 @@
 /*
  * Copyright (c) [2014-2015] Novell, Inc.
- * Copyright (c) [2016-2025] SUSE LLC
+ * Copyright (c) [2016-2026] SUSE LLC
  *
  * All Rights Reserved.
  *
@@ -125,6 +125,8 @@ namespace storage
 	getChildValue(node, "chunk-size", chunk_size);
 
 	getChildValue(node, "uuid", uuid);
+
+	getChildValue(node, "homehost", homehost);
 
 	getChildValue(node, "metadata", metadata);
 
@@ -583,6 +585,7 @@ namespace storage
 
 	const CmdMdadmDetail& cmd_mdadm_detail = system_info.getCmdMdadmDetail(get_name());
 	uuid = cmd_mdadm_detail.uuid;
+	homehost = cmd_mdadm_detail.homehost;
 	metadata = cmd_mdadm_detail.metadata;
 	md_level = cmd_mdadm_detail.level;
 
@@ -766,6 +769,8 @@ namespace storage
 
 	setChildValueIf(node, "uuid", uuid, !uuid.empty());
 
+	setChildValueIf(node, "homehost", homehost, !homehost.empty());
+
 	setChildValueIf(node, "metadata", metadata, !metadata.empty());
 
 	setChildValueIf(node, "in-etc-mdadm", in_etc_mdadm, !in_etc_mdadm);
@@ -876,7 +881,7 @@ namespace storage
 
 	return md_level == rhs.md_level && md_parity == rhs.md_parity &&
 	    chunk_size == rhs.chunk_size && metadata == rhs.metadata &&
-	    uuid == rhs.uuid && in_etc_mdadm == rhs.in_etc_mdadm;
+	    uuid == rhs.uuid && homehost == rhs.homehost && in_etc_mdadm == rhs.in_etc_mdadm;
     }
 
 
@@ -896,6 +901,8 @@ namespace storage
 
 	storage::log_diff(log, "uuid", uuid, rhs.uuid);
 
+	storage::log_diff(log, "homehost", homehost, rhs.homehost);
+
 	storage::log_diff(log, "in-etc-mdadm", in_etc_mdadm, rhs.in_etc_mdadm);
     }
 
@@ -913,6 +920,9 @@ namespace storage
 	out << " metadata:" << metadata;
 
 	out << " uuid:" << uuid;
+
+	if (!homehost.empty())
+	    out << " homehost:" << homehost;
 
 	out << " in-etc-mdadm:" << in_etc_mdadm;
     }

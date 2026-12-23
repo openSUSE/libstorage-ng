@@ -1,6 +1,6 @@
 /*
  * Copyright (c) [2014-2015] Novell, Inc.
- * Copyright (c) [2016-2025] SUSE LLC
+ * Copyright (c) [2016-2026] SUSE LLC
  *
  * All Rights Reserved.
  *
@@ -108,6 +108,8 @@ namespace storage
 	const string& get_uuid() const { return uuid; }
 	void set_uuid(const string& uuid) { Impl::uuid = uuid; }
 
+	const string& get_homehost() const { return homehost; }
+
 	const string& get_metadata() const { return metadata; }
 	void set_metadata(const string& metadata) { Impl::metadata = metadata; }
 
@@ -210,6 +212,8 @@ namespace storage
 	 * Note: Special MD RAID format.
 	 */
 	string uuid;
+
+	string homehost;
 
 	string metadata;
 

@@ -47,6 +47,7 @@
       <range>256</range>
       <md-level>RAID1</md-level>
       <uuid>fcb43c8a:ec953676:9d0a703d:89cf2f42</uuid>
+      <homehost>any</homehost>
       <metadata>1.0</metadata>
     </Md>
     <Md>
@@ -63,6 +64,7 @@
       <range>256</range>
       <md-level>RAID1</md-level>
       <uuid>623f3da0:9f31bf71:164fbf53:58ffcd65</uuid>
+      <homehost>any</homehost>
       <metadata>1.0</metadata>
     </Md>
     <LvmVg>

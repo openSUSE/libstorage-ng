@@ -1,6 +1,6 @@
 /*
  * Copyright (c) [2004-2014] Novell, Inc.
- * Copyright (c) [2017-2022] SUSE LLC
+ * Copyright (c) [2017-2027] SUSE LLC
  *
  * All Rights Reserved.
  *
@@ -40,7 +40,7 @@ namespace storage
 
 
     /**
-     * Parse (the --export variant of) mdadm --detail
+     * Parse (the --export variant of) mdadm --detail.
      */
     class CmdMdadmDetail
     {
@@ -56,6 +56,7 @@ namespace storage
 	string uuid;
 
 	string devname;
+	string homehost;
 	string metadata;
 	MdLevel level = MdLevel::UNKNOWN;
 
