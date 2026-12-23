@@ -41,6 +41,7 @@ BOOST_AUTO_TEST_CASE(create)
     Md* md0 = Md::create(staging, "/dev/md0");
 
     BOOST_CHECK_EQUAL(md0->get_metadata(), "");
+    BOOST_CHECK_EQUAL(md0->get_homehost(), "");
     BOOST_CHECK_EQUAL(md0->get_md_level(), MdLevel::UNKNOWN);
     BOOST_CHECK_EQUAL(md0->get_md_parity(), MdParity::DEFAULT);
     BOOST_CHECK_EQUAL(md0->get_size(), 0);
@@ -49,6 +50,7 @@ BOOST_AUTO_TEST_CASE(create)
     MdContainer* md127 = MdContainer::create(staging, "/dev/md127");
 
     BOOST_CHECK_EQUAL(md127->get_metadata(), "");
+    BOOST_CHECK_EQUAL(md127->get_homehost(), "");
     BOOST_CHECK_EQUAL(md127->get_md_level(), MdLevel::CONTAINER);
     BOOST_CHECK_EQUAL(md127->get_md_parity(), MdParity::DEFAULT);
     BOOST_CHECK_EQUAL(md127->get_size(), 0);
@@ -57,6 +59,7 @@ BOOST_AUTO_TEST_CASE(create)
     MdMember* md126 = MdMember::create(staging, "/dev/md126");
 
     BOOST_CHECK_EQUAL(md126->get_metadata(), "");
+    BOOST_CHECK_EQUAL(md126->get_homehost(), "");
     BOOST_CHECK_EQUAL(md126->get_md_level(), MdLevel::UNKNOWN);
     BOOST_CHECK_EQUAL(md126->get_md_parity(), MdParity::DEFAULT);
     BOOST_CHECK_EQUAL(md126->get_size(), 0);

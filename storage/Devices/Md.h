@@ -1,5 +1,5 @@
 /*
- * Copyright (c) [2016-2025] SUSE LLC
+ * Copyright (c) [2016-2026] SUSE LLC
  *
  * All Rights Reserved.
  *
@@ -227,6 +227,11 @@ namespace storage
 	 * Note: Special MD RAID format.
 	 */
 	void set_uuid(const std::string& uuid);
+
+	/**
+	 * Get the homehost of the MD RAID. Only for version-1 superblocks.
+	 */
+	const std::string& get_homehost() const;
 
 	/**
 	 * A string like "1.0" or "1.2" for Linux RAID, "imsm" or "ddf" for BIOS RAID

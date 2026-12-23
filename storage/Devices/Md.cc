@@ -1,5 +1,5 @@
 /*
- * Copyright (c) [2016-2025] SUSE LLC
+ * Copyright (c) [2016-2026] SUSE LLC
  *
  * All Rights Reserved.
  *
@@ -249,6 +249,13 @@ namespace storage
     Md::set_uuid(const string& uuid)
     {
 	get_impl().set_uuid(uuid);
+    }
+
+
+    const string&
+    Md::get_homehost() const
+    {
+	return get_impl().get_homehost();
     }
 
 
