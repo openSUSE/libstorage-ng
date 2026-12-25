@@ -8,34 +8,38 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-10 09:59+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-25 18:59+0000\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://l10n.opensuse.org/projects/libstorage/ng-"
+"master/lv/>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgid ""
 "\n"
 "are you serious?!"
 msgstr ""
+"\n"
+"vai tiešām?!"
 
 #. TRANSLATORS: appended after list of value to indicate that some
 #. values have been omitted
 #. %1$d is replaced by the number of elements omitted
 #, c-format
 msgid "%1$d more"
-msgstr ""
+msgstr "vēl %1$d"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the device name (e.g. /dev/sdc1),
 #. %2$s is replaced with the size (e.g. 60.00 GiB)
 #, c-format
 msgid "%1$s (%2$s)"
-msgstr ""
+msgstr "%1$s (%2$s)"
 
 #. TRANSLATORS: appended after list of value to indicate that some
 #. values have been omitted
@@ -43,14 +47,14 @@ msgstr ""
 #. %2$s is replaced by the number of elements omitted
 #, c-format
 msgid "%1$s and %2$d more"
-msgstr ""
+msgstr "%1$s un vēl %2$d"
 
 #. TRANSLATORS: used to construct list of values
 #. %1$s is replaced by first value
 #. %2$s is replaced by second value
 #, c-format
 msgid "%1$s and %2$s"
-msgstr ""
+msgstr "%1$s un %2$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -58,27 +62,27 @@ msgstr ""
 #. (e.g. "/dev/sdb1 (64.00 GiB) and /dev/sdc1 (160.00 GiB)")
 #, c-format
 msgid "%1$s is cached by %2$s"
-msgstr ""
+msgstr "%1$s kešo %2$s"
 
 #. TRANSLATORS: used to construct list of values
 #. %1$s is replaced by first value
 #. %2$s is replaced by second value
 #, c-format
 msgid "%1$s, %2$s"
-msgstr ""
+msgstr "%1$s, %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Activate encryption layer device on %1$s"
-msgstr ""
+msgstr "Aktivizēt šifrēšanas slāņa ierīci ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the device name (e.g. /dev/loop0),
 #. %2$s is replaced by the size (e.g. 20.00 GiB)
 #, c-format
 msgid "Activate hard disk %1$s (%2$s)"
-msgstr ""
+msgstr "Aktivizēt cieto disku %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -86,7 +90,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Activate logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Aktivizēt loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -94,7 +98,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Activate thin logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Aktivizēt plāno loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -102,48 +106,48 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Activate thin pool logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Aktivizēt plānā pūla loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: progress message
 #, c-format
 msgid "Activating BitLocker %s"
-msgstr ""
+msgstr "Aktivizē BitLocker %s"
 
 #. TRANSLATORS: error message
 #, c-format
 msgid "Activating BitLocker %s failed"
-msgstr ""
+msgstr "BitLocker %s aktivizēšana neizdevās"
 
 #. TRANSLATORS: progress message
 #, c-format
 msgid "Activating LUKS %s"
-msgstr ""
+msgstr "Aktivizē LUKS %s"
 
 #. TRANSLATORS: error message
 #, c-format
 msgid "Activating LUKS %s failed"
-msgstr ""
+msgstr "LUKS %s aktivizēšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Activating LVM"
-msgstr ""
+msgstr "Aktivizē LVM"
 
 #. TRANSLATORS: error message
 msgid "Activating LVM failed"
-msgstr ""
+msgstr "LVM aktivizēšana neizdevās"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Activating encryption layer device on %1$s"
-msgstr ""
+msgstr "Aktivizē šifrēšanas slāņa ierīci ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the device name (e.g. /dev/loop0),
 #. %2$s is replaced by the size (e.g. 20.00 GiB)
 #, c-format
 msgid "Activating hard disk %1$s (%2$s)"
-msgstr ""
+msgstr "Aktivizē cieto disku %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -151,15 +155,15 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Activating logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Aktivizē loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: progress message
 msgid "Activating multipath"
-msgstr ""
+msgstr "Aktivizē vairākceļu ierīces"
 
 #. TRANSLATORS: error message
 msgid "Activating multipath failed"
-msgstr ""
+msgstr "Vairākceļu ierīču aktivizēšana neizdevās"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -167,7 +171,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Activating thin logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Aktivizē plāno loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -175,7 +179,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Activating thin pool logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Aktivizē plānā pūla loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the device name (e.g. /dev/sdc1),
@@ -184,7 +188,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Add %1$s (%2$s) to btrfs on %3$s"
-msgstr ""
+msgstr "Pievienot %1$s (%2$s) btrfs datņu sistēmai ierīcē %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sdd),
@@ -194,25 +198,27 @@ msgstr ""
 #. %2$s is replaced by device name (e.g. /dev/md0)
 #, c-format
 msgid "Add %1$s to %2$s"
-msgstr ""
+msgstr "Pievienot %1$s ierīcei %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by md name (e.g. /dev/md0)
 #, c-format
 msgid "Add %1$s to /etc/mdadm.conf"
-msgstr ""
+msgstr "Pievienot %1$s datnē /etc/mdadm.conf"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Add device %1$s to LVM devices file"
-msgstr ""
+msgstr "Pievienot ierīci %1$s LVM ierīču datnē"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Add encryption layer device on %1$s to /etc/crypttab"
 msgstr ""
+"Pievienot šifrēšanas slāņa ierīci, kas atrodas ierīcē %1$s, datnē /etc/"
+"crypttab"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the mount point (e.g. /home),
@@ -220,7 +226,7 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Add mount point %1$s of %2$s to /etc/fstab"
-msgstr ""
+msgstr "Pievienot %2$s montēšanas punktu %1$s datnē /etc/fstab"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the mount point (e.g. /home),
@@ -230,6 +236,8 @@ msgstr ""
 #, c-format
 msgid "Add mount point %1$s of subvolume %2$s on %3$s to /etc/fstab"
 msgstr ""
+"Pievienot apakšsējuma %2$s (ierīcē %3$s) montēšanas punktu %1$s datnē /etc/"
+"fstab"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the device name (e.g. /dev/sdc1),
@@ -238,7 +246,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Adding %1$s (%2$s) to btrfs on %3$s"
-msgstr ""
+msgstr "Pievieno %1$s (%2$s) btrfs datņu sistēmai ierīcē %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sdd),
@@ -248,25 +256,27 @@ msgstr ""
 #. %2$s is replaced by device name (e.g. /dev/md0)
 #, c-format
 msgid "Adding %1$s to %2$s"
-msgstr ""
+msgstr "Pievieno %1$s ierīcei %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by md name (e.g. /dev/md0)
 #, c-format
 msgid "Adding %1$s to /etc/mdadm.conf"
-msgstr ""
+msgstr "Pievieno %1$s datnē /etc/mdadm.conf"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Adding device %1$s to LVM devices file"
-msgstr ""
+msgstr "Pievieno ierīci %1$s LVM ierīču datnē"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Adding encryption layer device on %1$s to /etc/crypttab"
 msgstr ""
+"Pievieno šifrēšanas slāņa ierīci, kas atrodas ierīcē %1$s, datnē /etc/"
+"crypttab"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the mount point (e.g. /home),
@@ -274,7 +284,7 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Adding mount point %1$s of %2$s to /etc/fstab"
-msgstr ""
+msgstr "Pievieno %2$s montēšanas punktu %1$s datnē /etc/fstab"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the mount point (e.g. /home),
@@ -284,6 +294,8 @@ msgstr ""
 #, c-format
 msgid "Adding mount point %1$s of subvolume %2$s on %3$s to /etc/fstab"
 msgstr ""
+"Pievieno apakšsējuma %2$s (ierīcē %3$s) montēšanas punktu %1$s datnē /etc/"
+"fstab"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the btrfs qgroup id (e.g. 1/0),
@@ -292,7 +304,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Assign qgroup %1$s to qgroup %2$s on %3$s"
-msgstr ""
+msgstr "Piešķirt kvotu grupu %1$s kvotu grupai %2$s ierīcē %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by subvolume path (e.g. var/log),
@@ -301,7 +313,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Assign qgroup of subvolume %1$s to qgroup %2$s on %3$s"
-msgstr ""
+msgstr "Piešķirt apakšsējuma %1$s kvotu grupu kvotu grupai %2$s ierīcē %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the btrfs qgroup id (e.g. 1/0),
@@ -310,7 +322,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Assigning qgroup %1$s to qgroup %2$s on %3$s"
-msgstr ""
+msgstr "Piešķir kvotu grupu %1$s kvotu grupai %2$s ierīcē %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by subvolume path (e.g. var/log),
@@ -319,7 +331,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Assigning qgroup of subvolume %1$s to qgroup %2$s on %3$s"
-msgstr ""
+msgstr "Piešķir apakšsējuma %1$s kvotu grupu kvotu grupai %2$s ierīcē %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
@@ -327,7 +339,7 @@ msgstr ""
 #. %3$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Attach bcache cache set on %1$s to bcache %2$s (%3$s)"
-msgstr ""
+msgstr "Piesaistīt bcache kešatmiņas kopu ierīcē %1$s pie bcache %2$s (%3$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
@@ -335,49 +347,49 @@ msgstr ""
 #. %3$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Attaching bcache cache set on %1$s to bcache %2$s (%3$s)"
-msgstr ""
+msgstr "Piesaista bcache kešatmiņas kopu ierīcē %1$s pie bcache %2$s (%3$s)"
 
 #. TRANSLATORS: symbol for "bytes" (best keep untranslated)
 msgid "B"
-msgstr ""
+msgstr "B"
 
 #. TRANSLATORS: name of partition type
 msgid "BIOS Boot Partition"
-msgstr ""
+msgstr "BIOS sāknēšanas nodalījums"
 
 #. TRANSLATORS: name of object
 msgid "Bcache"
-msgstr ""
+msgstr "Bcache"
 
 #. TRANSLATORS: name of object
 msgid "Bcache Cache Set"
-msgstr ""
+msgstr "Bcache kešatmiņas kopa"
 
 #. TRANSLATORS: name of object
 msgid "Bcachefs"
-msgstr ""
+msgstr "Bcachefs"
 
 #. TRANSLATORS: name of object
 msgid "BitLocker"
-msgstr ""
+msgstr "BitLocker"
 
 #. TRANSLATORS: name of object
 msgid "Btrfs"
-msgstr ""
+msgstr "Btrfs"
 
 #. TRANSLATORS: name of object
 msgid "Btrfs Qgroup"
-msgstr ""
+msgstr "Btrfs kvotu grupa"
 
 #. TRANSLATORS: name of object
 msgid "Btrfs Subvolume"
-msgstr ""
+msgstr "Btrfs apakšsējums"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1)
 #, c-format
 msgid "Clear boot flag of partition %1$s"
-msgstr ""
+msgstr "Noņemt nodalījuma %1$s sāknēšanas karogu"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by file system name (e.g. ext4),
@@ -385,25 +397,25 @@ msgstr ""
 #. /dev/sdb2 (1.00 GiB)),
 #, c-format
 msgid "Clear label of %1$s on %2$s"
-msgstr ""
+msgstr "Notīrīt %1$s etiķeti ierīcē %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #, c-format
 msgid "Clear label of partition %1$s"
-msgstr ""
+msgstr "Notīrīt nodalījuma %1$s etiķeti"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1)
 #, c-format
 msgid "Clear legacy boot flag of partition %1$s"
-msgstr ""
+msgstr "Noņemt nodalījuma %1$s mantoto sāknēšanas karogu"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1)
 #, c-format
 msgid "Clear no-automount flag of partition %1$s"
-msgstr ""
+msgstr "Noņemt nodalījuma %1$s automātiskās montēšanas aizlieguma karogu"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the subvolume path (e.g. var/log),
@@ -411,19 +423,19 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Clear option 'no copy on write' for subvolume %1$s on %2$s"
-msgstr ""
+msgstr "Noņemt opciju „no copy on write” apakšsējumam %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Clear protective MBR boot flag of GPT on %1$s"
-msgstr ""
+msgstr "Noņemt GPT aizsardzības MBR sāknēšanas karogu ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1)
 #, c-format
 msgid "Clearing boot flag of partition %1$s"
-msgstr ""
+msgstr "Noņem nodalījuma %1$s sāknēšanas karogu"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by file system name (e.g. ext4),
@@ -431,25 +443,25 @@ msgstr ""
 #. /dev/sdb2 (1.00 GiB)),
 #, c-format
 msgid "Clearing label of %1$s on %2$s"
-msgstr ""
+msgstr "Notīra %1$s etiķeti ierīcē %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #, c-format
 msgid "Clearing label of partition %1$s"
-msgstr ""
+msgstr "Notīra nodalījuma %1$s etiķeti"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1)
 #, c-format
 msgid "Clearing legacy boot flag of partition %1$s"
-msgstr ""
+msgstr "Noņem nodalījuma %1$s mantoto sāknēšanas karogu"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1)
 #, c-format
 msgid "Clearing no-automount flag of partition %1$s"
-msgstr ""
+msgstr "Noņem nodalījuma %1$s automātiskās montēšanas aizlieguma karogu"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the subvolume path (e.g. var/log),
@@ -457,13 +469,13 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Clearing option 'no copy on write' for subvolume %1$s on %2$s"
-msgstr ""
+msgstr "Noņem opciju „no copy on write” apakšsējumam %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Clearing protective MBR boot flag of GPT on %1$s"
-msgstr ""
+msgstr "Noņem GPT aizsardzības MBR sāknēšanas karogu ierīcē %1$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md level (e.g. RAID1),
@@ -479,6 +491,8 @@ msgid ""
 "Create %1$s %2$s (%3$s) for %4$s with %5$s\n"
 "from %6$s"
 msgstr ""
+"Izveidot %1$s %2$s (%3$s) ar %5$s montēšanai vietā %4$s\n"
+"no %6$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md level (e.g. RAID1),
@@ -492,6 +506,8 @@ msgid ""
 "Create %1$s %2$s (%3$s) for swap\n"
 "from %4$s"
 msgstr ""
+"Izveidot %1$s %2$s (%3$s) maiņatmiņai\n"
+"no %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md level (e.g. RAID1),
@@ -502,7 +518,7 @@ msgstr ""
 #. /dev/sda (512.00 GiB), /dev/sdb (512.00 GiB) and /dev/sdc (512.00 GiB)
 #, c-format
 msgid "Create %1$s %2$s (%3$s) from %4$s"
-msgstr ""
+msgstr "Izveidot %1$s %2$s (%3$s) no %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md name (e.g. /dev/md0),
@@ -517,6 +533,8 @@ msgid ""
 "Create %1$s %2$s (%3$s) with %4$s\n"
 "from %5$s"
 msgstr ""
+"Izveidot %1$s %2$s (%3$s) ar %4$s\n"
+"no %5$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by file system name (e.g. ext4),
@@ -524,19 +542,19 @@ msgstr ""
 #. /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Create %1$s on %2$s"
-msgstr ""
+msgstr "Izveidot %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Create DASD partition table on %1$s"
-msgstr ""
+msgstr "Izveidot DASD nodalījumu tabulu ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Create GPT on %1$s"
-msgstr ""
+msgstr "Izveidot GPT ierīcē %1$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -544,7 +562,7 @@ msgstr ""
 #. %3$s is replaced with the volume group name (e.g. system)
 #, c-format
 msgid "Create LVM logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Izveidot LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -556,6 +574,8 @@ msgstr ""
 msgid ""
 "Create LVM logical volume %1$s (%2$s) on volume group %3$s for %4$s with %5$s"
 msgstr ""
+"Izveidot LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s ar %5$s montēšanai "
+"vietā %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -563,7 +583,7 @@ msgstr ""
 #. %3$s is replaced with the volume group name (e.g. system)
 #, c-format
 msgid "Create LVM logical volume %1$s (%2$s) on volume group %3$s for swap"
-msgstr ""
+msgstr "Izveidot LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s maiņatmiņai"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -572,28 +592,28 @@ msgstr ""
 #. %4$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Create LVM logical volume %1$s (%2$s) on volume group %3$s with %4$s"
-msgstr ""
+msgstr "Izveidot LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s ar %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
 #. %2$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create LVM physical volume over %1$s (%2$s)"
-msgstr ""
+msgstr "Izveidot LVM fizisko sējumu ierīcē %1$s (%2$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
 #. %2$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create LVM physical volume over encrypted %1$s (%2$s)"
-msgstr ""
+msgstr "Izveidot LVM fizisko sējumu šifrētā ierīcē %1$s (%2$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
 #. %2$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create LVM volume device over %1$s (%2$s)"
-msgstr ""
+msgstr "Izveidot LVM sējuma ierīci virs %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by RAID level (e.g. RAID0),
@@ -603,20 +623,20 @@ msgstr ""
 #. /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Create MD %1$s %2$s (%3$s) from %4$s"
-msgstr ""
+msgstr "Izveidot MD %1$s %2$s (%3$s) no %4$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Create MS-DOS partition table on %1$s"
-msgstr ""
+msgstr "Izveidot MS-DOS nodalījumu tabulu ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/bcache0),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create bcache %1$s (%2$s)"
-msgstr ""
+msgstr "Izveidot bcache %1$s (%2$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -624,7 +644,7 @@ msgstr ""
 #. %3$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create bcache %1$s on %2$s (%3$s)"
-msgstr ""
+msgstr "Izveidot bcache %1$s ierīcē %2$s (%3$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -634,7 +654,7 @@ msgstr ""
 #. %5$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Create bcache %1$s on %2$s (%3$s) for %4$s with %5$s"
-msgstr ""
+msgstr "Izveidot bcache %1$s ierīcē %2$s (%3$s) ar %5$s montēšanai vietā %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -642,7 +662,7 @@ msgstr ""
 #. %3$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create bcache %1$s on %2$s (%3$s) for swap"
-msgstr ""
+msgstr "Izveidot bcache %1$s ierīcē %2$s (%3$s) maiņatmiņai"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -651,14 +671,14 @@ msgstr ""
 #. %4$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Create bcache %1$s on %2$s (%3$s) with %4$s"
-msgstr ""
+msgstr "Izveidot bcache %1$s ierīcē %2$s (%3$s) ar %4$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create bcache cache set on %1$s (%2$s)"
-msgstr ""
+msgstr "Izveidot bcache kešatmiņas kopu ierīcē %1$s (%2$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md name (e.g. /dev/md0),
@@ -672,6 +692,8 @@ msgid ""
 "Create encrypted %1$s %2$s (%3$s)\n"
 "from %4$s"
 msgstr ""
+"Izveidot šifrētu %1$s %2$s (%3$s)\n"
+"no %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md name (e.g. /dev/md0),
@@ -687,6 +709,8 @@ msgid ""
 "Create encrypted %1$s %2$s (%3$s) for %4$s with %5$s\n"
 "from %6$s"
 msgstr ""
+"Izveidot šifrētu %1$s %2$s (%3$s) ar %5$s montēšanai vietā %4$s\n"
+"no %6$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md level (e.g. RAID1),
@@ -700,6 +724,8 @@ msgid ""
 "Create encrypted %1$s %2$s (%3$s) for swap\n"
 "from %4$s"
 msgstr ""
+"Izveidot šifrētu %1$s %2$s (%3$s) maiņatmiņai\n"
+"no %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md name (e.g. /dev/md0),
@@ -714,6 +740,8 @@ msgid ""
 "Create encrypted %1$s %2$s (%3$s) with %4$s\n"
 "from %5$s"
 msgstr ""
+"Izveidot šifrētu %1$s %2$s (%3$s) ar %4$s\n"
+"no %5$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -721,7 +749,7 @@ msgstr ""
 #. %3$s is replaced with the volume group name (e.g. system)
 #, c-format
 msgid "Create encrypted LVM logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Izveidot šifrētu LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -734,6 +762,8 @@ msgid ""
 "Create encrypted LVM logical volume %1$s (%2$s) on volume group %3$s for "
 "%4$s with %5$s"
 msgstr ""
+"Izveidot šifrētu LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s ar %5$s "
+"montēšanai vietā %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -743,6 +773,7 @@ msgstr ""
 msgid ""
 "Create encrypted LVM logical volume %1$s (%2$s) on volume group %3$s for swap"
 msgstr ""
+"Izveidot šifrētu LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s maiņatmiņai"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -754,6 +785,7 @@ msgid ""
 "Create encrypted LVM logical volume %1$s (%2$s) on volume group %3$s with "
 "%4$s"
 msgstr ""
+"Izveidot šifrētu LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s ar %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -761,7 +793,7 @@ msgstr ""
 #. %3$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create encrypted bcache %1$s on %2$s (%3$s)"
-msgstr ""
+msgstr "Izveidot šifrētu bcache %1$s ierīcē %2$s (%3$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -772,6 +804,7 @@ msgstr ""
 #, c-format
 msgid "Create encrypted bcache %1$s on %2$s (%3$s) for %4$s with %5$s"
 msgstr ""
+"Izveidot šifrētu bcache %1$s ierīcē %2$s (%3$s) ar %5$s montēšanai vietā %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -779,7 +812,7 @@ msgstr ""
 #. %3$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create encrypted bcache %1$s on %2$s (%3$s) for swap"
-msgstr ""
+msgstr "Izveidot šifrētu bcache %1$s ierīcē %2$s (%3$s) maiņatmiņai"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -788,21 +821,21 @@ msgstr ""
 #. %4$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Create encrypted bcache %1$s on %2$s (%3$s) with %4$s"
-msgstr ""
+msgstr "Izveidot šifrētu bcache %1$s ierīcē %2$s (%3$s) ar %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
 #. %2$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create encrypted partition %1$s (%2$s)"
-msgstr ""
+msgstr "Izveidot šifrētu nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
 #. %2$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create encrypted partition %1$s (%2$s) as LVM physical volume"
-msgstr ""
+msgstr "Izveidot šifrētu nodalījumu %1$s (%2$s) kā LVM fizisko sējumu"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
@@ -811,14 +844,14 @@ msgstr ""
 #. %4$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Create encrypted partition %1$s (%2$s) for %3$s with %4$s"
-msgstr ""
+msgstr "Izveidot šifrētu nodalījumu %1$s (%2$s) ar %4$s montēšanai vietā %3$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
 #. %2$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create encrypted partition %1$s (%2$s) for swap"
-msgstr ""
+msgstr "Izveidot šifrētu nodalījumu %1$s (%2$s) maiņatmiņai"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
@@ -826,27 +859,27 @@ msgstr ""
 #. %3$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Create encrypted partition %1$s (%2$s) with %3$s"
-msgstr ""
+msgstr "Izveidot šifrētu nodalījumu %1$s (%2$s) ar %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Create encryption layer device on %1$s"
-msgstr ""
+msgstr "Izveidot šifrēšanas slāņa ierīci ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create extended partition %1$s (%2$s)"
-msgstr ""
+msgstr "Izveidot paplašināto nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the names of the devices with sizes (e.g. /dev/sda1
 #. (10.00 GiB) and /dev/sda2 (10.00 GiB))
 #, c-format
 msgid "Create file system btrfs on %1$s"
-msgstr ""
+msgstr "Izveidot btrfs datņu sistēmu ierīcē %1$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the names of the devices with sizes (e.g. /dev/sda1
@@ -854,34 +887,34 @@ msgstr ""
 #. %2$s is replaced with the mount point (e.g. /home)
 #, c-format
 msgid "Create file system btrfs on %1$s and mount at %2$s"
-msgstr ""
+msgstr "Izveidot btrfs datņu sistēmu ierīcē %1$s un montēt vietā %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the device name (e.g. /dev/loop0),
 #. %2$s is replaced by the size (e.g. 20.00 GiB)
 #, c-format
 msgid "Create hard disk %1$s (%2$s)"
-msgstr ""
+msgstr "Izveidot cieto disku %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/dasda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create implicit partition %1$s (%2$s)"
-msgstr ""
+msgstr "Izveidot netiešo nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/dasda)
 #, c-format
 msgid "Create implicit partition table on %1$s"
-msgstr ""
+msgstr "Izveidot netiešo nodalījumu tabulu ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create logical partition %1$s (%2$s)"
-msgstr ""
+msgstr "Izveidot loģisko nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -889,7 +922,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Create logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Izveidot loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
@@ -899,7 +932,7 @@ msgstr ""
 #. %2$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create partition %1$s (%2$s)"
-msgstr ""
+msgstr "Izveidot nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
@@ -907,14 +940,14 @@ msgstr ""
 #. %3$s is replaced with the partition id string (e.g. Linux LVM)
 #, c-format
 msgid "Create partition %1$s (%2$s) as %3$s"
-msgstr ""
+msgstr "Izveidot nodalījumu %1$s (%2$s) kā %3$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
 #. %2$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create partition %1$s (%2$s) as LVM physical volume"
-msgstr ""
+msgstr "Izveidot nodalījumu %1$s (%2$s) kā LVM fizisko sējumu"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
@@ -923,14 +956,14 @@ msgstr ""
 #. %4$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Create partition %1$s (%2$s) for %3$s with %4$s"
-msgstr ""
+msgstr "Izveidot nodalījumu %1$s (%2$s) ar %4$s montēšanai vietā %3$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
 #. %2$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create partition %1$s (%2$s) for swap"
-msgstr ""
+msgstr "Izveidot nodalījumu %1$s (%2$s) maiņatmiņai"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
@@ -938,20 +971,20 @@ msgstr ""
 #. %3$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Create partition %1$s (%2$s) with %3$s"
-msgstr ""
+msgstr "Izveidot nodalījumu %1$s (%2$s) ar %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Create physical volume on %1$s"
-msgstr ""
+msgstr "Izveidot fizisko sējumu ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Create primary partition %1$s (%2$s)"
-msgstr ""
+msgstr "Izveidot primāro nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the btrfs qgroup id (e.g. 1/0),
@@ -959,7 +992,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Create qgroup %1$s on %2$s"
-msgstr ""
+msgstr "Izveidot kvotu grupu %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by subvolume path (e.g. var/log),
@@ -971,7 +1004,7 @@ msgstr ""
 #. (10.00 GiB) and /dev/sdb1 (10.00 GiB))
 #, c-format
 msgid "Create subvolume %1$s on %2$s"
-msgstr ""
+msgstr "Izveidot apakšsējumu %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -979,7 +1012,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Create thin logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Izveidot plāno loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -987,14 +1020,14 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Create thin pool logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Izveidot plānā pūla loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced with the volume group name (e.g. system),
 #. %2$s is replaced with the size (e.g. 2.00 GiB),
 #, c-format
 msgid "Create volume group %1$s (%2$s)"
-msgstr ""
+msgstr "Izveidot sējumu grupu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by volume group name (e.g. system),
@@ -1003,7 +1036,7 @@ msgstr ""
 #. /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Create volume group %1$s (%2$s) from %3$s"
-msgstr ""
+msgstr "Izveidot sējumu grupu %1$s (%2$s) no %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced with the volume group name (e.g. system),
@@ -1012,7 +1045,7 @@ msgstr ""
 #. (10.00 GiB and /dev/sda2 (10.00 GiB))
 #, c-format
 msgid "Create volume group %1$s (%2$s) with %3$s"
-msgstr ""
+msgstr "Izveidot sējumu grupu %1$s (%2$s) ar %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by file system name (e.g. ext4),
@@ -1020,19 +1053,19 @@ msgstr ""
 #. /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Creating %1$s on %2$s"
-msgstr ""
+msgstr "Izveido %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Creating DASD partition table on %1$s"
-msgstr ""
+msgstr "Izveido DASD nodalījumu tabulu ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Creating GPT on %1$s"
-msgstr ""
+msgstr "Izveido GPT ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by RAID level (e.g. RAID0),
@@ -1042,67 +1075,67 @@ msgstr ""
 #. /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Creating MD %1$s %2$s (%3$s) from %4$s"
-msgstr ""
+msgstr "Izveido MD %1$s %2$s (%3$s) no %4$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Creating MS-DOS partition table on %1$s"
-msgstr ""
+msgstr "Izveido MS-DOS nodalījumu tabulu ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/bcache0),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Creating bcache %1$s (%2$s)"
-msgstr ""
+msgstr "Izveido bcache %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Creating bcache cache set %1$s (%2$s)"
-msgstr ""
+msgstr "Izveido bcache kešatmiņas kopu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Creating encryption layer device on %1$s"
-msgstr ""
+msgstr "Izveido šifrēšanas slāņa ierīci ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Creating extended partition %1$s (%2$s)"
-msgstr ""
+msgstr "Izveido paplašināto nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the device name (e.g. /dev/loop0),
 #. %2$s is replaced by the size (e.g. 20.00 GiB)
 #, c-format
 msgid "Creating hard disk %1$s (%2$s)"
-msgstr ""
+msgstr "Izveido cieto disku %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/dasda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Creating implicit partition %1$s (%2$s)"
-msgstr ""
+msgstr "Izveido netiešo nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/dasda)
 #, c-format
 msgid "Creating implicit partition table on %1$s"
-msgstr ""
+msgstr "Izveido netiešo nodalījumu tabulu ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Creating logical partition %1$s (%2$s)"
-msgstr ""
+msgstr "Izveido loģisko nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1110,27 +1143,27 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Creating logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Izveido loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Creating partition %1$s (%2$s)"
-msgstr ""
+msgstr "Izveido nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Creating physical volume on %1$s"
-msgstr ""
+msgstr "Izveido fizisko sējumu ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Creating primary partition %1$s (%2$s)"
-msgstr ""
+msgstr "Izveido primāro nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the btrfs qgroup id (e.g. 1/0),
@@ -1138,7 +1171,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Creating qgroup %1$s on %2$s"
-msgstr ""
+msgstr "Izveido kvotu grupu %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by subvolume path (e.g. var/log),
@@ -1146,7 +1179,7 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Creating subvolume %1$s on %2$s"
-msgstr ""
+msgstr "Izveido apakšsējumu %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1154,7 +1187,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Creating thin logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Izveido plāno loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1162,7 +1195,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Creating thin pool logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Izveido plānā pūla loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by volume group name (e.g. system),
@@ -1171,31 +1204,31 @@ msgstr ""
 #. /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Creating volume group %1$s (%2$s) from %3$s"
-msgstr ""
+msgstr "Izveido sējumu grupu %1$s (%2$s) no %3$s"
 
 #. TRANSLATORS: name of object
 msgid "DASD"
-msgstr ""
+msgstr "DASD"
 
 #. TRANSLATORS: name of object
 msgid "DASD Partition Table"
-msgstr ""
+msgstr "DASD nodalījumu tabula"
 
 #. TRANSLATORS: name of object
 msgid "DM RAID"
-msgstr ""
+msgstr "DM RAID"
 
 #. TRANSLATORS: name of partition type
 msgid "DOS12 Partition"
-msgstr ""
+msgstr "DOS12 nodalījums"
 
 #. TRANSLATORS: name of partition type
 msgid "DOS16 Partition"
-msgstr ""
+msgstr "DOS16 nodalījums"
 
 #. TRANSLATORS: name of partition type
 msgid "DOS32 Partition"
-msgstr ""
+msgstr "DOS32 nodalījums"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by RAID level (e.g. RAID0),
@@ -1203,27 +1236,27 @@ msgstr ""
 #. %3$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deactivate MD %1$s %2$s (%3$s)"
-msgstr ""
+msgstr "Deaktivizēt MD %1$s %2$s (%3$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/bcache0),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deactivate bcache %1$s (%2$s)"
-msgstr ""
+msgstr "Deaktivizēt bcache %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deactivate bcache cache set on %1$s (%2$s)"
-msgstr ""
+msgstr "Deaktivizēt bcache kešatmiņas kopu ierīcē %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Deactivate encryption layer device on %1$s"
-msgstr ""
+msgstr "Deaktivizēt šifrēšanas slāņa ierīci ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1231,14 +1264,14 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Deactivate logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Deaktivizēt loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by multipath name (e.g. /dev/mapper/36005076305ffc73a00000000000013b4),
 #. %2$s is replaced by size (e.g. 1.00 TiB)
 #, c-format
 msgid "Deactivate multipath %1$s (%2$s)"
-msgstr ""
+msgstr "Deaktivizēt vairākceļu ierīci %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1246,7 +1279,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Deactivate thin logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Deaktivizēt plāno loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1254,7 +1287,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Deactivate thin pool logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Deaktivizēt plānā pūla loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by RAID level (e.g. RAID0),
@@ -1262,27 +1295,27 @@ msgstr ""
 #. %3$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deactivating MD %1$s %2$s (%3$s)"
-msgstr ""
+msgstr "Deaktivizē MD %1$s %2$s (%3$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/bcache0),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deactivating bcache %1$s (%2$s)"
-msgstr ""
+msgstr "Deaktivizē bcache %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deactivating bcache cache set on %1$s (%2$s)"
-msgstr ""
+msgstr "Deaktivizē bcache kešatmiņas kopu ierīcē %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Deactivating encryption layer device on %1$s"
-msgstr ""
+msgstr "Deaktivizē šifrēšanas slāņa ierīci ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1290,14 +1323,14 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Deactivating logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Deaktivizē loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by multipath name (e.g. /dev/mapper/36005076305ffc73a00000000000013b4),
 #. %2$s is replaced by size (e.g. 1.00 TiB)
 #, c-format
 msgid "Deactivating multipath %1$s (%2$s)"
-msgstr ""
+msgstr "Deaktivizē vairākceļu ierīci %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1305,7 +1338,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Deactivating thin logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Deaktivizē plāno loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1313,7 +1346,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Deactivating thin pool logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Deaktivizē plānā pūla loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md level (e.g. RAID1),
@@ -1321,7 +1354,7 @@ msgstr ""
 #. %3$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Delete %1$s %2$s (%3$s)"
-msgstr ""
+msgstr "Dzēst %1$s %2$s (%3$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by file system name (e.g. ext4),
@@ -1329,19 +1362,19 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Delete %1$s on %2$s"
-msgstr ""
+msgstr "Dzēst %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Delete DASD partition table on %1$s"
-msgstr ""
+msgstr "Dzēst DASD nodalījumu tabulu ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Delete GPT on %1$s"
-msgstr ""
+msgstr "Dzēst GPT ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by RAID level (e.g. RAID0),
@@ -1349,20 +1382,20 @@ msgstr ""
 #. %3$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Delete MD %1$s %2$s (%3$s)"
-msgstr ""
+msgstr "Dzēst MD %1$s %2$s (%3$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Delete MS-DOS partition table on %1$s"
-msgstr ""
+msgstr "Dzēst MS-DOS nodalījumu tabulu ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/bcache0),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Delete bcache %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēst bcache %1$s (%2$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -1370,54 +1403,54 @@ msgstr ""
 #. %3$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Delete bcache %1$s on %2$s (%3$s)"
-msgstr ""
+msgstr "Dzēst bcache %1$s ierīcē %2$s (%3$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Delete bcache cache set on %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēst bcache kešatmiņas kopu ierīcē %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Delete encryption layer device on %1$s"
-msgstr ""
+msgstr "Dzēst šifrēšanas slāņa ierīci ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Delete extended partition %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēst paplašināto nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the names of the devices with sizes (e.g. /dev/sda1
 #. (10.00 GiB and /dev/sda2 (10.00 GiB))
 #, c-format
 msgid "Delete file system btrfs on %1$s"
-msgstr ""
+msgstr "Dzēst btrfs datņu sistēmu ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/dasda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Delete implicit partition %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēst netiešo nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/dasda)
 #, c-format
 msgid "Delete implicit partition table on %1$s"
-msgstr ""
+msgstr "Dzēst netiešo nodalījumu tabulu ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Delete logical partition %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēst loģisko nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1425,7 +1458,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Delete logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Dzēst loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
@@ -1435,20 +1468,20 @@ msgstr ""
 #. %2$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Delete partition %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēst nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Delete physical volume on %1$s"
-msgstr ""
+msgstr "Dzēst fizisko sējumu ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Delete primary partition %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēst primāro nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the subvolume path (e.g. var/log),
@@ -1460,7 +1493,7 @@ msgstr ""
 #. (10.00 GiB) and /dev/sdb1 (10.00 GiB))
 #, c-format
 msgid "Delete subvolume %1$s on %2$s"
-msgstr ""
+msgstr "Dzēst apakšsējumu %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1468,7 +1501,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Delete thin logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Dzēst plāno loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1476,14 +1509,14 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Delete thin pool logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Dzēst plānā pūla loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by volume group name (e.g. system),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Delete volume group %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēst sējumu grupu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by file system name (e.g. ext4),
@@ -1491,19 +1524,19 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Deleting %1$s on %2$s"
-msgstr ""
+msgstr "Dzēš %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Deleting DASD partition table on %1$s"
-msgstr ""
+msgstr "Dzēš DASD nodalījumu tabulu ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Deleting GPT on %1$s"
-msgstr ""
+msgstr "Dzēš GPT ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by RAID level (e.g. RAID0),
@@ -1511,60 +1544,60 @@ msgstr ""
 #. %3$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deleting MD %1$s %2$s (%3$s)"
-msgstr ""
+msgstr "Dzēš MD %1$s %2$s (%3$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Deleting MS-DOS partition table on %1$s"
-msgstr ""
+msgstr "Dzēš MS-DOS nodalījumu tabulu ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/bcache0),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deleting bcache %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēš bcache %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deleting bcache cache set on %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēš bcache kešatmiņas kopu ierīcē %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Deleting encryption layer device on %1$s"
-msgstr ""
+msgstr "Dzēš šifrēšanas slāņa ierīci ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deleting extended partition %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēš paplašināto nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/dasda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deleting implicit partition %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēš netiešo nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/dasda)
 #, c-format
 msgid "Deleting implicit partition table on %1$s"
-msgstr ""
+msgstr "Dzēš netiešo nodalījumu tabulu ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deleting logical partition %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēš loģisko nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1572,27 +1605,27 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Deleting logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Dzēš loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deleting partition %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēš nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Deleting physical volume on %1$s"
-msgstr ""
+msgstr "Dzēš fizisko sējumu ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deleting primary partition %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēš primāro nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the subvolume path (e.g. var/log),
@@ -1600,7 +1633,7 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Deleting subvolume %1$s on %2$s"
-msgstr ""
+msgstr "Dzēš apakšsējumu %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1608,7 +1641,7 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Deleting thin logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Dzēš plāno loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -1616,14 +1649,14 @@ msgstr ""
 #. %3$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Deleting thin pool logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Dzēš plānā pūla loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by volume group name (e.g. system),
 #. %2$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Deleting volume group %1$s (%2$s)"
-msgstr ""
+msgstr "Dzēš sējumu grupu %1$s (%2$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
@@ -1631,7 +1664,7 @@ msgstr ""
 #. %3$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Detach bcache cache set on %1$s from bcache %2$s (%3$s)"
-msgstr ""
+msgstr "Atsaistīt bcache kešatmiņas kopu ierīcē %1$s no bcache %2$s (%3$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
@@ -1639,7 +1672,7 @@ msgstr ""
 #. %3$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Detaching bcache cache set on %1$s from bcache %2$s (%3$s)"
-msgstr ""
+msgstr "Atsaista bcache kešatmiņas kopu ierīcē %1$s no bcache %2$s (%3$s)"
 
 #. TRANSLATORS: Error message displayed during probing,
 #. %1$s is replaced by a list of device names joined by newlines (e.g.
@@ -1653,6 +1686,12 @@ msgid ""
 "These logical volumes are ignored. Operations on the\n"
 "corresponding volume groups may fail."
 msgstr ""
+"Konstatēti neatbalstītu tipu LVM loģiskie sējumi:\n"
+"\n"
+"%1$s\n"
+"\n"
+"Šie loģiskie sējumi tiek ignorēti. Darbības ar\n"
+"atbilstošajām sējumu grupām var neizdoties."
 
 #. TRANSLATORS: Error message displayed during probing,
 #. %1$s is replaced by the filesystem type (e.g. ext4),
@@ -1663,6 +1702,8 @@ msgid ""
 "Detected a %1$s file system next to a partition table of type %2$s on the\n"
 "device %3$s. The file system will be ignored."
 msgstr ""
+"Ierīcē %3$s konstatēta %1$s datņu sistēma līdzās %2$s tipa\n"
+"nodalījumu tabulai. Datņu sistēma tiks ignorēta."
 
 #. TRANSLATORS: Error message displayed during probing,
 #. %1$s is replaced by the partition table type (e.g. GPT),
@@ -1672,6 +1713,8 @@ msgid ""
 "Detected a LUKS device next to a partition table of type %1$s on the\n"
 "device %2$s. The LUKS device will be ignored."
 msgstr ""
+"Ierīcē %2$s konstatēta LUKS ierīce līdzās %1$s tipa\n"
+"nodalījumu tabulai. LUKS ierīce tiks ignorēta."
 
 #. TRANSLATORS: Error message displayed during probing,
 #. %1$s is replaced by the partition table type (e.g. GPT),
@@ -1681,6 +1724,8 @@ msgid ""
 "Detected a LVM logical volume next to a partition table of type %1$s on the\n"
 "device %2$s. The LVM logical volume will be ignored as good as possible."
 msgstr ""
+"Ierīcē %2$s konstatēts LVM loģiskais sējums līdzās %1$s tipa\n"
+"nodalījumu tabulai. LVM loģiskais sējums, ciktāl iespējams, tiks ignorēts."
 
 #. TRANSLATORS: Error message displayed during probing,
 #. %1$s is replaced by the filesystem type (e.g. minix),
@@ -1690,6 +1735,8 @@ msgid ""
 "Detected an unsupported file system of type %1$s on the\n"
 "device %2$s."
 msgstr ""
+"Ierīcē %2$s konstatēta neatbalstīta\n"
+"%1$s tipa datņu sistēma."
 
 #. TRANSLATORS: Error message displayed during probing,
 #. %1$s is replaced by the partition table type (e.g. BSD),
@@ -1699,58 +1746,60 @@ msgid ""
 "Detected an unsupported partition table of type %1$s on the\n"
 "device %2$s."
 msgstr ""
+"Ierīcē %2$s konstatēta neatbalstīta\n"
+"%1$s tipa nodalījumu tabula."
 
 #. TRANSLATORS: name of partition type
 msgid "Diagnostics Partition"
-msgstr ""
+msgstr "Diagnostikas nodalījums"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by one or more devices (e.g /dev/sda1 (2.00 GiB)
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Disable quota on %1$s"
-msgstr ""
+msgstr "Atspējot kvotu ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by one or more devices (e.g /dev/sda1 (2.00 GiB)
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Disabling quota on %1$s"
-msgstr ""
+msgstr "Atspējo kvotu ierīcē %1$s"
 
 #. TRANSLATORS: name of object
 msgid "Disk"
-msgstr ""
+msgstr "Disks"
 
 #. TRANSLATORS: symbol for "exa" (best keep untranslated)
 msgid "E"
-msgstr ""
+msgstr "E"
 
 #. TRANSLATORS: symbol for "exa bytes" (best keep untranslated)
 msgid "EB"
-msgstr ""
+msgstr "EB"
 
 #. TRANSLATORS: name of partition type
 msgid "EFI System Partition"
-msgstr ""
+msgstr "EFI sistēmas nodalījums"
 
 #. TRANSLATORS: symbol for "exbi bytes" (best keep untranslated)
 msgid "EiB"
-msgstr ""
+msgstr "EiB"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by one or more devices (e.g /dev/sda1 (2.00 GiB)
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Enable quota on %1$s"
-msgstr ""
+msgstr "Iespējot kvotu ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by one or more devices (e.g /dev/sda1 (2.00 GiB)
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Enabling quota %1$s"
-msgstr ""
+msgstr "Iespējo kvotu ierīcē %1$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md level (e.g. RAID1),
@@ -1758,7 +1807,7 @@ msgstr ""
 #. %3$s is replaced with the size (e.g. 2.00 GiB),
 #, c-format
 msgid "Encrypt %1$s %2$s (%3$s)"
-msgstr ""
+msgstr "Šifrēt %1$s %2$s (%3$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md level (e.g. RAID1),
@@ -1768,7 +1817,7 @@ msgstr ""
 #. %5$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Encrypt %1$s %2$s (%3$s) for %4$s with %5$s"
-msgstr ""
+msgstr "Šifrēt %1$s %2$s (%3$s) ar %5$s montēšanai vietā %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md level (e.g. RAID1),
@@ -1777,7 +1826,7 @@ msgstr ""
 #. %4$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Encrypt %1$s %2$s (%3$s) with %4$s"
-msgstr ""
+msgstr "Šifrēt %1$s %2$s (%3$s) ar %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -1785,7 +1834,7 @@ msgstr ""
 #. %3$s is replaced with the volume group name (e.g. system)
 #, c-format
 msgid "Encrypt LVM logical volume %1$s (%2$s) on volume group %3$s"
-msgstr ""
+msgstr "Šifrēt LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -1798,6 +1847,8 @@ msgid ""
 "Encrypt LVM logical volume %1$s (%2$s) on volume group %3$s for %4$s with "
 "%5$s"
 msgstr ""
+"Šifrēt LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s ar %5$s montēšanai "
+"vietā %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -1806,7 +1857,7 @@ msgstr ""
 #. %4$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Encrypt LVM logical volume %1$s (%2$s) on volume group %3$s with %4$s"
-msgstr ""
+msgstr "Šifrēt LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s ar %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -1814,7 +1865,7 @@ msgstr ""
 #. %3$s is replaced with the size (e.g. 2.00 GiB),
 #, c-format
 msgid "Encrypt bcache %1$s on %2$s (%3$s)"
-msgstr ""
+msgstr "Šifrēt bcache %1$s ierīcē %2$s (%3$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -1824,7 +1875,7 @@ msgstr ""
 #. %5$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Encrypt bcache %1$s on %2$s (%3$s) for %4$s with %5$s"
-msgstr ""
+msgstr "Šifrēt bcache %1$s ierīcē %2$s (%3$s) ar %5$s montēšanai vietā %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -1833,14 +1884,14 @@ msgstr ""
 #. %4$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Encrypt bcache %1$s on %2$s (%3$s) with %4$s"
-msgstr ""
+msgstr "Šifrēt bcache %1$s ierīcē %2$s (%3$s) ar %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
 #. %2$s is replaced with the size (e.g. 2.00 GiB),
 #, c-format
 msgid "Encrypt partition %1$s (%2$s)"
-msgstr ""
+msgstr "Šifrēt nodalījumu %1$s (%2$s)"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
@@ -1849,7 +1900,7 @@ msgstr ""
 #. %4$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Encrypt partition %1$s (%2$s) for %3$s with %4$s"
-msgstr ""
+msgstr "Šifrēt nodalījumu %1$s (%2$s) ar %4$s montēšanai vietā %3$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
@@ -1857,44 +1908,44 @@ msgstr ""
 #. %3$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Encrypt partition %1$s (%2$s) with %3$s"
-msgstr ""
+msgstr "Šifrēt nodalījumu %1$s (%2$s) ar %3$s"
 
 #. TRANSLATORS: name of object
 msgid "Encryption"
-msgstr ""
+msgstr "Šifrēšana"
 
 #. TRANSLATORS: name of object
 msgid "Erofs"
-msgstr ""
+msgstr "Erofs"
 
 #. TRANSLATORS: name of object
 msgid "Ext2"
-msgstr ""
+msgstr "Ext2"
 
 #. TRANSLATORS: name of object
 msgid "Ext3"
-msgstr ""
+msgstr "Ext3"
 
 #. TRANSLATORS: name of object
 msgid "Ext4"
-msgstr ""
+msgstr "Ext4"
 
 #. TRANSLATORS: name of partition type
 msgid "Extended Boot Loader"
-msgstr ""
+msgstr "Paplašinātais sāknētājs"
 
 #. TRANSLATORS: name of partition type
 msgid "Extended Partition"
-msgstr ""
+msgstr "Paplašinātais nodalījums"
 
 #. TRANSLATORS: name of object
 msgid "F2FS"
-msgstr ""
+msgstr "F2FS"
 
 #. TRANSLATORS: error message
 #, c-format
 msgid "Failed to find device %s"
-msgstr ""
+msgstr "Neizdevās atrast ierīci %s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md level (e.g. RAID1),
@@ -1904,7 +1955,7 @@ msgstr ""
 #. %5$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Format %1$s %2$s (%3$s) for %4$s with %5$s"
-msgstr ""
+msgstr "Formatēt %1$s %2$s (%3$s) ar %5$s montēšanai vietā %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md level (e.g. RAID1),
@@ -1913,7 +1964,7 @@ msgstr ""
 #. %4$s is replaced with the file system type (e.g. ext4)
 #, c-format
 msgid "Format %1$s %2$s (%3$s) with %4$s"
-msgstr ""
+msgstr "Formatēt %1$s %2$s (%3$s) ar %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -1925,6 +1976,8 @@ msgstr ""
 msgid ""
 "Format LVM logical volume %1$s (%2$s) on volume group %3$s for %4$s with %5$s"
 msgstr ""
+"Formatēt LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s ar %5$s montēšanai "
+"vietā %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -1933,7 +1986,7 @@ msgstr ""
 #. %4$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Format LVM logical volume %1$s (%2$s) on volume group %3$s with %4$s"
-msgstr ""
+msgstr "Formatēt LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s ar %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -1943,7 +1996,7 @@ msgstr ""
 #. %5$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Format bcache %1$s on %2$s (%3$s) for %4$s with %5$s"
-msgstr ""
+msgstr "Formatēt bcache %1$s ierīcē %2$s (%3$s) ar %5$s montēšanai vietā %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -1952,21 +2005,21 @@ msgstr ""
 #. %4$s is replaced with the file system type (e.g. ext4)
 #, c-format
 msgid "Format bcache %1$s on %2$s (%3$s) with %4$s"
-msgstr ""
+msgstr "Formatēt bcache %1$s ierīcē %2$s (%3$s) ar %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
 #. %2$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Format partition %1$s (%2$s) as encrypted swap"
-msgstr ""
+msgstr "Formatēt nodalījumu %1$s (%2$s) kā šifrētu maiņatmiņu"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
 #. %2$s is replaced with the size (e.g. 2.00 GiB)
 #, c-format
 msgid "Format partition %1$s (%2$s) as swap"
-msgstr ""
+msgstr "Formatēt nodalījumu %1$s (%2$s) kā maiņatmiņu"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
@@ -1975,7 +2028,7 @@ msgstr ""
 #. %4$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Format partition %1$s (%2$s) for %3$s with %4$s"
-msgstr ""
+msgstr "Formatēt nodalījumu %1$s (%2$s) ar %4$s montēšanai vietā %3$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
@@ -1983,23 +2036,23 @@ msgstr ""
 #. %3$s is replaced with the file system name (e.g. ext4)
 #, c-format
 msgid "Format partition %1$s (%2$s) with %3$s"
-msgstr ""
+msgstr "Formatēt nodalījumu %1$s (%2$s) ar %3$s"
 
 #. TRANSLATORS: symbol for "giga" (best keep untranslated)
 msgid "G"
-msgstr ""
+msgstr "G"
 
 #. TRANSLATORS: symbol for "giga bytes" (best keep untranslated)
 msgid "GB"
-msgstr ""
+msgstr "GB"
 
 #. TRANSLATORS: name of object
 msgid "GPT"
-msgstr ""
+msgstr "GPT"
 
 #. TRANSLATORS: symbol for "gibi bytes" (best keep untranslated)
 msgid "GiB"
-msgstr ""
+msgstr "GiB"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
@@ -2011,6 +2064,8 @@ msgstr ""
 #, c-format
 msgid "Grow %1$s of %2$s on %3$s from %4$s to %5$s"
 msgstr ""
+"Palielināt ierīci %1$s, kas pieder %2$s datņu sistēmai ierīcē %3$s, no %4$s "
+"līdz %5$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by file system (e.g. ext4),
@@ -2019,7 +2074,7 @@ msgstr ""
 #. %4$s is replaced by new size (e.g. 2.00 GiB)
 #, c-format
 msgid "Grow %1$s on %2$s from %3$s to %4$s"
-msgstr ""
+msgstr "Palielināt %1$s ierīcē %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
@@ -2027,7 +2082,7 @@ msgstr ""
 #. %3$s is replaced by new size (e.g. 2.00 GiB)
 #, c-format
 msgid "Grow encryption layer device on %1$s from %2$s to %3$s"
-msgstr ""
+msgstr "Palielināt šifrēšanas slāņa ierīci ierīcē %1$s no %2$s līdz %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -2036,7 +2091,7 @@ msgstr ""
 #. %4$s is replaced by new size (e.g. 2.00 GiB)
 #, c-format
 msgid "Grow logical volume %1$s on volume group %2$s from %3$s to %4$s"
-msgstr ""
+msgstr "Palielināt loģisko sējumu %1$s sējumu grupā %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
@@ -2044,7 +2099,7 @@ msgstr ""
 #. %3$s is replaced by new size (e.g. 2.00 GiB)
 #, c-format
 msgid "Grow partition %1$s from %2$s to %3$s"
-msgstr ""
+msgstr "Palielināt nodalījumu %1$s no %2$s līdz %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sdb1),
@@ -2052,7 +2107,7 @@ msgstr ""
 #. %3$s is replaced by new size (e.g. 2.00 GiB)
 #, c-format
 msgid "Grow physical volume on %1$s from %2$s to %3$s"
-msgstr ""
+msgstr "Palielināt fizisko sējumu ierīcē %1$s no %2$s līdz %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -2062,6 +2117,7 @@ msgstr ""
 #, c-format
 msgid "Grow thin logical volume %1$s on volume group %2$s from %3$s to %4$s"
 msgstr ""
+"Palielināt plāno loģisko sējumu %1$s sējumu grupā %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -2072,6 +2128,7 @@ msgstr ""
 msgid ""
 "Grow thin pool logical volume %1$s on volume group %2$s from %3$s to %4$s"
 msgstr ""
+"Palielināt plānā pūla loģisko sējumu %1$s sējumu grupā %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
@@ -2083,6 +2140,8 @@ msgstr ""
 #, c-format
 msgid "Growing %1$s of %2$s on %3$s from %4$s to %5$s"
 msgstr ""
+"Palielina ierīci %1$s, kas pieder %2$s datņu sistēmai ierīcē %3$s, no %4$s "
+"līdz %5$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by file system (e.g. ext4),
@@ -2091,7 +2150,7 @@ msgstr ""
 #. %4$s is replaced by new size (e.g. 2.00 GiB)
 #, c-format
 msgid "Growing %1$s on %2$s from %3$s to %4$s"
-msgstr ""
+msgstr "Palielina %1$s ierīcē %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
@@ -2099,7 +2158,7 @@ msgstr ""
 #. %3$s is replaced by new size (e.g. 2.00 GiB)
 #, c-format
 msgid "Growing encryption layer device on %1$s from %2$s to %3$s"
-msgstr ""
+msgstr "Palielina šifrēšanas slāņa ierīci ierīcē %1$s no %2$s līdz %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -2108,7 +2167,7 @@ msgstr ""
 #. %4$s is replaced by new size (e.g. 2.00 GiB)
 #, c-format
 msgid "Growing logical volume %1$s on volume group %2$s from %3$s to %4$s"
-msgstr ""
+msgstr "Palielina loģisko sējumu %1$s sējumu grupā %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
@@ -2116,7 +2175,7 @@ msgstr ""
 #. %3$s is replaced by new size (e.g. 2.00 GiB)
 #, c-format
 msgid "Growing partition %1$s from %2$s to %3$s"
-msgstr ""
+msgstr "Palielina nodalījumu %1$s no %2$s līdz %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sdb1),
@@ -2124,7 +2183,7 @@ msgstr ""
 #. %3$s is replaced by new size (e.g. 2.00 GiB)
 #, c-format
 msgid "Growing physical volume on %1$s from %2$s to %3$s"
-msgstr ""
+msgstr "Palielina fizisko sējumu ierīcē %1$s no %2$s līdz %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -2133,7 +2192,7 @@ msgstr ""
 #. %4$s is replaced by new size (e.g. 2.00 GiB)
 #, c-format
 msgid "Growing thin logical volume %1$s on volume group %2$s from %3$s to %4$s"
-msgstr ""
+msgstr "Palielina plāno loģisko sējumu %1$s sējumu grupā %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -2144,185 +2203,186 @@ msgstr ""
 msgid ""
 "Growing thin pool logical volume %1$s on volume group %2$s from %3$s to %4$s"
 msgstr ""
+"Palielina plānā pūla loģisko sējumu %1$s sējumu grupā %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: name of object
 msgid "ISO 9660"
-msgstr ""
+msgstr "ISO 9660"
 
 #. TRANSLATORS: name of object
 msgid "Implicit Partition Table"
-msgstr ""
+msgstr "Netiešā nodalījumu tabula"
 
 #. TRANSLATORS: name of partition type
 msgid "Intel RST"
-msgstr ""
+msgstr "Intel RST"
 
 #. TRANSLATORS: name of object
 msgid "JFS"
-msgstr ""
+msgstr "JFS"
 
 #. TRANSLATORS: symbol for "kibi bytes" (best keep untranslated)
 msgid "KiB"
-msgstr ""
+msgstr "KiB"
 
 #. TRANSLATORS: name of object
 msgid "LUKS"
-msgstr ""
+msgstr "LUKS"
 
 #. TRANSLATORS: name of object
 msgid "LVM Logical Volume"
-msgstr ""
+msgstr "LVM loģiskais sējums"
 
 #. TRANSLATORS: name of object
 msgid "LVM Physical Volume"
-msgstr ""
+msgstr "LVM fiziskais sējums"
 
 #. TRANSLATORS: name of object
 msgid "LVM Volume Group"
-msgstr ""
+msgstr "LVM sējumu grupa"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux"
-msgstr ""
+msgstr "Linux"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Home"
-msgstr ""
+msgstr "Linux mājas nodalījums"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux LVM"
-msgstr ""
+msgstr "Linux LVM"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux RAID"
-msgstr ""
+msgstr "Linux RAID"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Root Partition (ARM 32-bit)"
-msgstr ""
+msgstr "Linux saknes nodalījums (ARM 32 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Root Partition (ARM 64-bit)"
-msgstr ""
+msgstr "Linux saknes nodalījums (ARM 64 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Root Partition (PPC 32-bit)"
-msgstr ""
+msgstr "Linux saknes nodalījums (PPC 32 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Root Partition (PPC 64-bit BE)"
-msgstr ""
+msgstr "Linux saknes nodalījums (PPC 64 bitu BE)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Root Partition (PPC 64-bit LE)"
-msgstr ""
+msgstr "Linux saknes nodalījums (PPC 64 bitu LE)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Root Partition (RISC-V 32-bit)"
-msgstr ""
+msgstr "Linux saknes nodalījums (RISC-V 32 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Root Partition (RISC-V 64-bit)"
-msgstr ""
+msgstr "Linux saknes nodalījums (RISC-V 64 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Root Partition (S/390 32-bit)"
-msgstr ""
+msgstr "Linux saknes nodalījums (S/390 32 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Root Partition (S/390 64-bit)"
-msgstr ""
+msgstr "Linux saknes nodalījums (S/390 64 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Root Partition (x86 32-bit)"
-msgstr ""
+msgstr "Linux saknes nodalījums (x86 32 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Root Partition (x86 64-bit)"
-msgstr ""
+msgstr "Linux saknes nodalījums (x86 64 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Server Data"
-msgstr ""
+msgstr "Linux servera dati"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux Swap"
-msgstr ""
+msgstr "Linux maiņatmiņa"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux USR Partition (ARM 32-bit)"
-msgstr ""
+msgstr "Linux USR nodalījums (ARM 32 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux USR Partition (ARM 64-bit)"
-msgstr ""
+msgstr "Linux USR nodalījums (ARM 64 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux USR Partition (PPC 32-bit)"
-msgstr ""
+msgstr "Linux USR nodalījums (PPC 32 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux USR Partition (PPC 64-bit BE)"
-msgstr ""
+msgstr "Linux USR nodalījums (PPC 64 bitu BE)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux USR Partition (PPC 64-bit LE)"
-msgstr ""
+msgstr "Linux USR nodalījums (PPC 64 bitu LE)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux USR Partition (RISC-V 32-bit)"
-msgstr ""
+msgstr "Linux USR nodalījums (RISC-V 32 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux USR Partition (RISC-V 64-bit)"
-msgstr ""
+msgstr "Linux USR nodalījums (RISC-V 64 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux USR Partition (S/390 32-bit)"
-msgstr ""
+msgstr "Linux USR nodalījums (S/390 32 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux USR Partition (S/390 64-bit)"
-msgstr ""
+msgstr "Linux USR nodalījums (S/390 64 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux USR Partition (x86 32-bit)"
-msgstr ""
+msgstr "Linux USR nodalījums (x86 32 bitu)"
 
 #. TRANSLATORS: name of partition type
 msgid "Linux USR Partition (x86 64-bit)"
-msgstr ""
+msgstr "Linux USR nodalījums (x86 64 bitu)"
 
 #. TRANSLATORS: symbol for "mega" (best keep untranslated)
 msgid "M"
-msgstr ""
+msgstr "M"
 
 #. TRANSLATORS: symbol for "mega bytes" (best keep untranslated)
 msgid "MB"
-msgstr ""
+msgstr "MB"
 
 #. TRANSLATORS: name of object
 msgid "MD RAID"
-msgstr ""
+msgstr "MD RAID"
 
 #. TRANSLATORS: name of object
 msgid "MS-DOS Partition Table"
-msgstr ""
+msgstr "MS-DOS nodalījumu tabula"
 
 #. TRANSLATORS: symbol for "mebi bytes" (best keep untranslated)
 msgid "MiB"
-msgstr ""
+msgstr "MiB"
 
 #. TRANSLATORS: name of partition type
 msgid "Microsoft Reserved Partition"
-msgstr ""
+msgstr "Microsoft rezervētais nodalījums"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the names of the devices with sizes (e.g. /dev/sda1
 #. (10.00 GiB) and /dev/sda2 (10.00 GiB))
 #, c-format
 msgid "Modify btrfs qgroups on %1$s"
-msgstr ""
+msgstr "Mainīt btrfs kvotu grupas ierīcē %1$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the subvolume path (e.g. var/log),
@@ -2330,7 +2390,7 @@ msgstr ""
 #. (10.00 GiB) and /dev/sdb1 (10.00 GiB))
 #, c-format
 msgid "Modify subvolume %1$s on %2$s"
-msgstr ""
+msgstr "Mainīt apakšsējumu %1$s ierīcē %2$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the md level (e.g. RAID1),
@@ -2339,7 +2399,7 @@ msgstr ""
 #. %4$s is replaced with the mount point (e.g. /home)
 #, c-format
 msgid "Mount %1$s %2$s (%3$s) at %4$s"
-msgstr ""
+msgstr "Montēt %1$s %2$s (%3$s) vietā %4$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by one or more device names (e.g /dev/sda1 (1.00 GiB)
@@ -2347,7 +2407,7 @@ msgstr ""
 #. %2$s is replaced by the mount point (e.g. /home)
 #, c-format
 msgid "Mount %1$s at %2$s"
-msgstr ""
+msgstr "Montēt %1$s vietā %2$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the logical volume name (e.g. root),
@@ -2356,18 +2416,18 @@ msgstr ""
 #. %4$s is replaced with the mount point (e.g. /home)
 #, c-format
 msgid "Mount LVM logical volume %1$s (%2$s) on volume group %3$s at %4$s"
-msgstr ""
+msgstr "Montēt LVM loģisko sējumu %1$s (%2$s) sējumu grupā %3$s vietā %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the nfs name (e.g. 99.99.00.00:path),
 #. %2$s is replaced with the mount point (e.g. /home)
 #, c-format
 msgid "Mount NFS %1$s on %2$s"
-msgstr ""
+msgstr "Montēt NFS %1$s vietā %2$s"
 
 #. TRANSLATORS: name of object
 msgid "Mount Point"
-msgstr ""
+msgstr "Montēšanas punkts"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the bcache name (e.g. /dev/bcache0),
@@ -2376,7 +2436,7 @@ msgstr ""
 #. %4$s is replaced with the mount point (e.g. /home)
 #, c-format
 msgid "Mount bcache %1$s on %2$s (%3$s) at %4$s"
-msgstr ""
+msgstr "Montēt bcache %1$s ierīcē %2$s (%3$s) vietā %4$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the names of the devices with sizes (e.g. /dev/sda1
@@ -2384,7 +2444,7 @@ msgstr ""
 #. %2$s is replaced with the mount point (e.g. /home)
 #, c-format
 msgid "Mount file system btrfs on %1$s at %2$s"
-msgstr ""
+msgstr "Montēt btrfs datņu sistēmu ierīcē %1$s vietā %2$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the partition name (e.g. /dev/sda1),
@@ -2392,7 +2452,7 @@ msgstr ""
 #. %3$s is replaced with the mount point (e.g. /home)
 #, c-format
 msgid "Mount partition %1$s (%2$s) at %3$s"
-msgstr ""
+msgstr "Montēt nodalījumu %1$s (%2$s) vietā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the subvolume path (e.g. home),
@@ -2401,13 +2461,13 @@ msgstr ""
 #. %3$s is replaced by the mount point (e.g. /home)
 #, c-format
 msgid "Mount subvolume %1$s on %2$s at %3$s"
-msgstr ""
+msgstr "Montēt apakšsējumu %1$s ierīcē %2$s vietā %3$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the mount point (e.g. /tmp)
 #, c-format
 msgid "Mount tmpfs at %1$s"
-msgstr ""
+msgstr "Montēt tmpfs vietā %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by one or more device names (e.g /dev/sda1 (1.00 GiB)
@@ -2415,7 +2475,7 @@ msgstr ""
 #. %2$s is replaced by the mount point (e.g. /home)
 #, c-format
 msgid "Mounting %1$s at %2$s"
-msgstr ""
+msgstr "Montē %1$s vietā %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the subvolume path (e.g. home),
@@ -2424,246 +2484,246 @@ msgstr ""
 #. %3$s is replaced by the mount point (e.g. /home)
 #, c-format
 msgid "Mounting subvolume %1$s on %2$s at %3$s"
-msgstr ""
+msgstr "Montē apakšsējumu %1$s ierīcē %2$s vietā %3$s"
 
 #. TRANSLATORS: name of object
 msgid "Multipath"
-msgstr ""
+msgstr "Vairākceļu ierīce"
 
 #. TRANSLATORS: name of object
 msgid "NFS"
-msgstr ""
+msgstr "NFS"
 
 #. TRANSLATORS: name of object
 msgid "NILFS2"
-msgstr ""
+msgstr "NILFS2"
 
 #. TRANSLATORS: name of object
 msgid "NTFS"
-msgstr ""
+msgstr "NTFS"
 
 #. TRANSLATORS: name of partition type
 msgid "NTFS Partition"
-msgstr ""
+msgstr "NTFS nodalījums"
 
 #. TRANSLATORS: symbol for "peta" (best keep untranslated)
 msgid "P"
-msgstr ""
+msgstr "P"
 
 #. TRANSLATORS: symbol for "peta bytes" (best keep untranslated)
 msgid "PB"
-msgstr ""
+msgstr "PB"
 
 #. TRANSLATORS: name of partition type
 msgid "PReP Boot Partition"
-msgstr ""
+msgstr "PReP sāknēšanas nodalījums"
 
 #. TRANSLATORS: name of object
 msgid "Partition"
-msgstr ""
+msgstr "Nodalījums"
 
 #. TRANSLATORS: symbol for "pebi bytes" (best keep untranslated)
 msgid "PiB"
-msgstr ""
+msgstr "PiB"
 
 #. TRANSLATORS: name of object
 msgid "Plain Encryption"
-msgstr ""
+msgstr "Vienkāršā šifrēšana"
 
 msgid "Probing BitLocker"
-msgstr ""
+msgstr "Nosaka BitLocker"
 
 #. TRANSLATORS: error message
 msgid "Probing BitLocker failed"
-msgstr ""
+msgstr "BitLocker noteikšana neizdevās"
 
 #. TRANSLATORS: error message
 #, c-format
 msgid "Probing DASD %s failed"
-msgstr ""
+msgstr "DASD %s noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing DASDs"
-msgstr ""
+msgstr "Nosaka DASD"
 
 #. TRANSLATORS: error message
 msgid "Probing DASDs failed"
-msgstr ""
+msgstr "DASD noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing DM RAIDs"
-msgstr ""
+msgstr "Nosaka DM RAID"
 
 #. TRANSLATORS: error message
 msgid "Probing DM RAIDs failed"
-msgstr ""
+msgstr "DM RAID noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing LUKS"
-msgstr ""
+msgstr "Nosaka LUKS"
 
 #. TRANSLATORS: error message
 msgid "Probing LUKS failed"
-msgstr ""
+msgstr "LUKS noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing LVM"
-msgstr ""
+msgstr "Nosaka LVM"
 
 #. TRANSLATORS: error message
 msgid "Probing LVM failed"
-msgstr ""
+msgstr "LVM noteikšana neizdevās"
 
 #. TRANSLATORS: error message
 #, c-format
 msgid "Probing MD RAID %s failed"
-msgstr ""
+msgstr "MD RAID %s noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing MD RAIDs"
-msgstr ""
+msgstr "Nosaka MD RAID"
 
 #. TRANSLATORS: error message
 msgid "Probing MD RAIDs failed"
-msgstr ""
+msgstr "MD RAID noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing NFS"
-msgstr ""
+msgstr "Nosaka NFS"
 
 #. TRANSLATORS: error message
 msgid "Probing NFS failed"
-msgstr ""
+msgstr "NFS noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing additional attributes"
-msgstr ""
+msgstr "Nosaka papildu atribūtus"
 
 #. TRANSLATORS: error message
 msgid "Probing additional attributes failed"
-msgstr ""
+msgstr "Papildu atribūtu noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing bcache"
-msgstr ""
+msgstr "Nosaka bcache"
 
 #. TRANSLATORS: error message
 #, c-format
 msgid "Probing bcache %s failed"
-msgstr ""
+msgstr "Bcache %s noteikšana neizdevās"
 
 #. TRANSLATORS: error message
 msgid "Probing bcache failed"
-msgstr ""
+msgstr "Bcache noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing device relationships"
-msgstr ""
+msgstr "Nosaka ierīču savstarpējās saistības"
 
 #. TRANSLATORS: error message
 msgid "Probing device relationships failed"
-msgstr ""
+msgstr "Ierīču savstarpējo saistību noteikšana neizdevās"
 
 #. TRANSLATORS: error message
 #, c-format
 msgid "Probing disk %s failed"
-msgstr ""
+msgstr "Diska %s noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing disks"
-msgstr ""
+msgstr "Nosaka diskus"
 
 #. TRANSLATORS: error message
 msgid "Probing disks failed"
-msgstr ""
+msgstr "Disku noteikšana neizdevās"
 
 #. TRANSLATORS: error message
 msgid "Probing failed"
-msgstr ""
+msgstr "Noteikšana neizdevās"
 
 #. TRANSLATORS: error message
 #, c-format
 msgid "Probing file system on %s failed"
-msgstr ""
+msgstr "Datņu sistēmas noteikšana ierīcē %s neizdevās"
 
 #. TRANSLATORS: error message
 #, c-format
 msgid "Probing file system with UUID %s failed"
-msgstr ""
+msgstr "Datņu sistēmas ar UUID %s noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing file systems"
-msgstr ""
+msgstr "Nosaka datņu sistēmas"
 
 #. TRANSLATORS: error message
 msgid "Probing file systems failed"
-msgstr ""
+msgstr "Datņu sistēmu noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing multipath"
-msgstr ""
+msgstr "Nosaka vairākceļu ierīces"
 
 #. TRANSLATORS: error message
 msgid "Probing multipath failed"
-msgstr ""
+msgstr "Vairākceļu ierīču noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing partitions"
-msgstr ""
+msgstr "Nosaka nodalījumus"
 
 #. TRANSLATORS: error message
 msgid "Probing partitions failed"
-msgstr ""
+msgstr "Nodalījumu noteikšana neizdevās"
 
 #. TRANSLATORS: error message
 #, c-format
 msgid "Probing partitions on %s failed"
-msgstr ""
+msgstr "Nodalījumu noteikšana ierīcē %s neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing plain encryptions"
-msgstr ""
+msgstr "Nosaka vienkāršo šifrēšanu"
 
 #. TRANSLATORS: error message
 msgid "Probing plain encryptions failed"
-msgstr ""
+msgstr "Vienkāršās šifrēšanas noteikšana neizdevās"
 
 #. TRANSLATORS: error message
 #, c-format
 msgid "Probing stray block device %s failed"
-msgstr ""
+msgstr "Savrupas bloka ierīces %s noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing stray block devices"
-msgstr ""
+msgstr "Nosaka savrupas bloka ierīces"
 
 #. TRANSLATORS: error message
 msgid "Probing stray block devices failed"
-msgstr ""
+msgstr "Savrupu bloka ierīču noteikšana neizdevās"
 
 #. TRANSLATORS: progress message
 msgid "Probing tmpfs"
-msgstr ""
+msgstr "Nosaka tmpfs"
 
 #. TRANSLATORS: error message
 msgid "Probing tmpfs failed"
-msgstr ""
+msgstr "Tmpfs noteikšana neizdevās"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Reduce volume group %1$s by missing physical volumes"
-msgstr ""
+msgstr "Samazināt sējumu grupu %1$s, izslēdzot trūkstošos fiziskos sējumus"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by volume group name (e.g. system)
 #, c-format
 msgid "Reducing volume group %1$s by missing physical volumes"
-msgstr ""
+msgstr "Samazina sējumu grupu %1$s, izslēdzot trūkstošos fiziskos sējumus"
 
 #. TRANSLATORS: name of object
 msgid "ReiserFS"
-msgstr ""
+msgstr "ReiserFS"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the device name (e.g. /dev/sdc1),
@@ -2672,7 +2732,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Remove %1$s (%2$s) from btrfs on %3$s"
-msgstr ""
+msgstr "Noņemt %1$s (%2$s) no btrfs datņu sistēmas ierīcē %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sdd),
@@ -2682,25 +2742,27 @@ msgstr ""
 #. %2$s is replaced by device name (e.g. /dev/md0)
 #, c-format
 msgid "Remove %1$s from %2$s"
-msgstr ""
+msgstr "Noņemt %1$s no %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by md name (e.g. /dev/md0)
 #, c-format
 msgid "Remove %1$s from /etc/mdadm.conf"
-msgstr ""
+msgstr "Noņemt %1$s no datnes /etc/mdadm.conf"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Remove device %1$s from LVM devices file"
-msgstr ""
+msgstr "Noņemt ierīci %1$s no LVM ierīču datnes"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Remove encryption layer device on %1$s from /etc/crypttab"
 msgstr ""
+"Noņemt šifrēšanas slāņa ierīci, kas atrodas ierīcē %1$s, no datnes /etc/"
+"crypttab"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the mount point (e.g. /home),
@@ -2708,7 +2770,7 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Remove mount point %1$s of %2$s from /etc/fstab"
-msgstr ""
+msgstr "Noņemt %2$s montēšanas punktu %1$s no datnes /etc/fstab"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the mount point (e.g. /home),
@@ -2718,6 +2780,8 @@ msgstr ""
 #, c-format
 msgid "Remove mount point %1$s of subvolume %2$s on %3$s from /etc/fstab"
 msgstr ""
+"Noņemt apakšsējuma %2$s (ierīcē %3$s) montēšanas punktu %1$s no datnes /etc/"
+"fstab"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the btrfs qgroup id (e.g. 1/0),
@@ -2725,7 +2789,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Remove qgroup %1$s on %2$s"
-msgstr ""
+msgstr "Noņemt kvotu grupu %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the device name (e.g. /dev/sdc1),
@@ -2734,7 +2798,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Removing %1$s (%2$s) from btrfs on %3$s"
-msgstr ""
+msgstr "Noņem %1$s (%2$s) no btrfs datņu sistēmas ierīcē %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sdd),
@@ -2744,25 +2808,27 @@ msgstr ""
 #. %2$s is replaced by device name (e.g. /dev/md0)
 #, c-format
 msgid "Removing %1$s from %2$s"
-msgstr ""
+msgstr "Noņem %1$s no %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by md name (e.g. /dev/md0)
 #, c-format
 msgid "Removing %1$s from /etc/mdadm.conf"
-msgstr ""
+msgstr "Noņem %1$s no datnes /etc/mdadm.conf"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Removing device %1$s from LVM devices file"
-msgstr ""
+msgstr "Noņem ierīci %1$s no LVM ierīču datnes"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1)
 #, c-format
 msgid "Removing encryption layer device on %1$s from /etc/crypttab"
 msgstr ""
+"Noņem šifrēšanas slāņa ierīci, kas atrodas ierīcē %1$s, no datnes /etc/"
+"crypttab"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the mount point (e.g. /home),
@@ -2770,7 +2836,7 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Removing mount point %1$s of %2$s from /etc/fstab"
-msgstr ""
+msgstr "Noņem %2$s montēšanas punktu %1$s no datnes /etc/fstab"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the mount point (e.g. /home),
@@ -2780,6 +2846,8 @@ msgstr ""
 #, c-format
 msgid "Removing mount point %1$s of subvolume %2$s on %3$s from /etc/fstab"
 msgstr ""
+"Noņem apakšsējuma %2$s (ierīcē %3$s) montēšanas punktu %1$s no datnes /etc/"
+"fstab"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the btrfs qgroup id (e.g. 1/0),
@@ -2787,14 +2855,14 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Removing qgroup %1$s on %2$s"
-msgstr ""
+msgstr "Noņem kvotu grupu %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda6),
 #. %2$s is replaced by device name (e.g. /dev/sda5)
 #, c-format
 msgid "Rename encryption layer device from %1$s to %2$s in /etc/crypttab"
-msgstr ""
+msgstr "Pārdēvēt šifrēšanas slāņa ierīci %1$s par %2$s datnē /etc/crypttab"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the old logical volume name (e.g. foo),
@@ -2802,7 +2870,7 @@ msgstr ""
 #. %3$s is replaced with the volume group name (e.g. system)
 #, c-format
 msgid "Rename logical volume %1$s to %2$s on volume group %3$s"
-msgstr ""
+msgstr "Pārdēvēt loģisko sējumu %1$s par %2$s sējumu grupā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by mount point (e.g. /home),
@@ -2810,21 +2878,21 @@ msgstr ""
 #. %3$s is replaced by device name (e.g. /dev/sda5)
 #, c-format
 msgid "Rename mount point %1$s from %2$s to %3$s in /etc/fstab"
-msgstr ""
+msgstr "Pārdēvēt montēšanas punkta %1$s ierīci %2$s par %3$s datnē /etc/fstab"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the old volume group name (e.g. foo),
 #. %2$s is replaced with the new volume group name (e.g. bar)
 #, c-format
 msgid "Rename volume group %1$s to %2$s"
-msgstr ""
+msgstr "Pārdēvēt sējumu grupu %1$s par %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda6),
 #. %2$s is replaced by device name (e.g. /dev/sda5)
 #, c-format
 msgid "Renaming encryption layer device from %1$s to %2$s in /etc/crypttab"
-msgstr ""
+msgstr "Pārdēvē šifrēšanas slāņa ierīci %1$s par %2$s datnē /etc/crypttab"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by mount point (e.g. /home),
@@ -2832,19 +2900,19 @@ msgstr ""
 #. %3$s is replaced by device name (e.g. /dev/sda5)
 #, c-format
 msgid "Renaming mount point %1$s from %2$s to %3$s in /etc/fstab"
-msgstr ""
+msgstr "Pārdēvē montēšanas punkta %1$s ierīci %2$s par %3$s datnē /etc/fstab"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Repair GPT on %1$s"
-msgstr ""
+msgstr "Labot GPT ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Repairing GPT on %1$s"
-msgstr ""
+msgstr "Labo GPT ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by file system name (e.g. ext4),
@@ -2853,13 +2921,13 @@ msgstr ""
 #. %3$s is replaced by UUID (e.g. 3cfa63b5-4d29-43e6-8658-57b74f68fd7f)
 #, c-format
 msgid "Set UUID of %1$s on %2$s to %3$s"
-msgstr ""
+msgstr "Iestatīt %1$s UUID ierīcē %2$s uz %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1)
 #, c-format
 msgid "Set boot flag of partition %1$s"
-msgstr ""
+msgstr "Iestatīt nodalījuma %1$s sāknēšanas karogu"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by cache mode (e.g. writeback),
@@ -2867,7 +2935,7 @@ msgstr ""
 #. %3$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Set cache mode to %1$s for bcache %2$s (%3$s)"
-msgstr ""
+msgstr "Iestatīt kešatmiņas režīmu %1$s bcache %2$s (%3$s)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the subvolume path (e.g. var/log),
@@ -2875,14 +2943,14 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Set default subvolume to subvolume %1$s on %2$s"
-msgstr ""
+msgstr "Iestatīt apakšsējumu %1$s ierīcē %2$s kā noklusējuma apakšsējumu"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by partition id string (e.g. Linux LVM)
 #, c-format
 msgid "Set id of partition %1$s to %2$s"
-msgstr ""
+msgstr "Iestatīt nodalījuma %1$s ID uz %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
@@ -2890,14 +2958,14 @@ msgstr ""
 #. 0x%3$02X is replaced by partition id (e.g. 0x8E)
 #, c-format
 msgid "Set id of partition %1$s to %2$s (0x%3$02X)"
-msgstr ""
+msgstr "Iestatīt nodalījuma %1$s ID uz %2$s (0x%3$02X)"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. 0x%2$02X is replaced by partition id (e.g. 0x8E)
 #, c-format
 msgid "Set id of partition %1$s to 0x%2$02X"
-msgstr ""
+msgstr "Iestatīt nodalījuma %1$s ID uz 0x%2$02X"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by file system name (e.g. ext4),
@@ -2906,20 +2974,20 @@ msgstr ""
 #. %3$s is replaced by label (e.g. ROOT)
 #, c-format
 msgid "Set label of %1$s on %2$s to %3$s"
-msgstr ""
+msgstr "Iestatīt %1$s etiķeti ierīcē %2$s uz %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by partition label (e.g. ROOT),
 #, c-format
 msgid "Set label of partition %1$s to %2$s"
-msgstr ""
+msgstr "Iestatīt nodalījuma %1$s etiķeti uz %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1)
 #, c-format
 msgid "Set legacy boot flag of partition %1$s"
-msgstr ""
+msgstr "Iestatīt nodalījuma %1$s mantoto sāknēšanas karogu"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the btrfs qgroup id (e.g. 1/0),
@@ -2927,7 +2995,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Set limits for qgroup %1$s on %2$s"
-msgstr ""
+msgstr "Iestatīt ierobežojumus kvotu grupai %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by subvolume path (e.g. var/log),
@@ -2935,13 +3003,13 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Set limits for qgroup of subvolume %1$s on %2$s"
-msgstr ""
+msgstr "Iestatīt ierobežojumus apakšsējuma %1$s kvotu grupai ierīcē %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1)
 #, c-format
 msgid "Set no-automount flag of partition %1$s"
-msgstr ""
+msgstr "Iestatīt nodalījuma %1$s automātiskās montēšanas aizlieguma karogu"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the subvolume path (e.g. var/log),
@@ -2949,13 +3017,13 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Set option 'no copy on write' for subvolume %1$s on %2$s"
-msgstr ""
+msgstr "Iestatīt opciju „no copy on write” apakšsējumam %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Set protective MBR boot flag of GPT on %1$s"
-msgstr ""
+msgstr "Iestatīt GPT aizsardzības MBR sāknēšanas karogu ierīcē %1$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by file system name (e.g. ext4),
@@ -2963,7 +3031,7 @@ msgstr ""
 #. /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Set tune options of %1$s on %2$s"
-msgstr ""
+msgstr "Iestatīt %1$s pielāgošanas opcijas ierīcē %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by file system name (e.g. ext4),
@@ -2972,13 +3040,13 @@ msgstr ""
 #. %3$s is replaced by UUID (e.g. 3cfa63b5-4d29-43e6-8658-57b74f68fd7f)
 #, c-format
 msgid "Setting UUID of %1$s on %2$s to %3$s"
-msgstr ""
+msgstr "Iestata %1$s UUID ierīcē %2$s uz %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1)
 #, c-format
 msgid "Setting boot flag of partition %1$s"
-msgstr ""
+msgstr "Iestata nodalījuma %1$s sāknēšanas karogu"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by cache mode (e.g. writeback),
@@ -2986,7 +3054,7 @@ msgstr ""
 #. %3$s is replaced by size (e.g. 2.00 GiB)
 #, c-format
 msgid "Setting cache mode to %1$s for bcache %2$s (%3$s)"
-msgstr ""
+msgstr "Iestata kešatmiņas režīmu %1$s bcache %2$s (%3$s)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the subvolume path (e.g. var/log),
@@ -2994,14 +3062,14 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Setting default subvolume to subvolume %1$s on %2$s"
-msgstr ""
+msgstr "Iestata apakšsējumu %1$s ierīcē %2$s kā noklusējuma apakšsējumu"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by partition id string (e.g. Linux LVM)
 #, c-format
 msgid "Setting id of partition %1$s to %2$s"
-msgstr ""
+msgstr "Iestata nodalījuma %1$s ID uz %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
@@ -3009,14 +3077,14 @@ msgstr ""
 #. 0x%3$02X is replaced by partition id (e.g. 0x8E)
 #, c-format
 msgid "Setting id of partition %1$s to %2$s (0x%3$02X)"
-msgstr ""
+msgstr "Iestata nodalījuma %1$s ID uz %2$s (0x%3$02X)"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. 0x%2$02X is replaced by partition id (e.g. 0x8E)
 #, c-format
 msgid "Setting id of partition %1$s to 0x%2$02X"
-msgstr ""
+msgstr "Iestata nodalījuma %1$s ID uz 0x%2$02X"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by file system name (e.g. ext4),
@@ -3025,20 +3093,20 @@ msgstr ""
 #. %3$s is replaced by label (e.g. ROOT)
 #, c-format
 msgid "Setting label of %1$s on %2$s to %3$s"
-msgstr ""
+msgstr "Iestata %1$s etiķeti ierīcē %2$s uz %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
 #. %2$s is replaced by partition label (e.g. ROOT),
 #, c-format
 msgid "Setting label of partition %1$s to %2$s"
-msgstr ""
+msgstr "Iestata nodalījuma %1$s etiķeti uz %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1)
 #, c-format
 msgid "Setting legacy boot flag of partition %1$s"
-msgstr ""
+msgstr "Iestata nodalījuma %1$s mantoto sāknēšanas karogu"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the btrfs qgroup id (e.g. 1/0),
@@ -3046,7 +3114,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Setting limits for qgroup %1$s on %2$s"
-msgstr ""
+msgstr "Iestata ierobežojumus kvotu grupai %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by subvolume path (e.g. var/log),
@@ -3054,13 +3122,13 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Setting limits for qgroup of subvolume %1$s on %2$s"
-msgstr ""
+msgstr "Iestata ierobežojumus apakšsējuma %1$s kvotu grupai ierīcē %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1)
 #, c-format
 msgid "Setting no-automount flag of partition %1$s"
-msgstr ""
+msgstr "Iestata nodalījuma %1$s automātiskās montēšanas aizlieguma karogu"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the subvolume path (e.g. var/log),
@@ -3068,13 +3136,13 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Setting option 'no copy on write' for subvolume %1$s on %2$s"
-msgstr ""
+msgstr "Iestata opciju „no copy on write” apakšsējumam %1$s ierīcē %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda)
 #, c-format
 msgid "Setting protective MBR boot flag of GPT on %1$s"
-msgstr ""
+msgstr "Iestata GPT aizsardzības MBR sāknēšanas karogu ierīcē %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by file system name (e.g. ext4),
@@ -3082,7 +3150,7 @@ msgstr ""
 #. /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Setting tune options of %1$s on %2$s"
-msgstr ""
+msgstr "Iestata %1$s pielāgošanas opcijas ierīcē %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
@@ -3094,6 +3162,8 @@ msgstr ""
 #, c-format
 msgid "Shrink %1$s of %2$s on %3$s from %4$s to %5$s"
 msgstr ""
+"Samazināt ierīci %1$s, kas pieder %2$s datņu sistēmai ierīcē %3$s, no %4$s "
+"līdz %5$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by file system (e.g. ext4),
@@ -3102,7 +3172,7 @@ msgstr ""
 #. %4$s is replaced by new size (e.g. 1.00 GiB)
 #, c-format
 msgid "Shrink %1$s on %2$s from %3$s to %4$s"
-msgstr ""
+msgstr "Samazināt %1$s ierīcē %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
@@ -3110,7 +3180,7 @@ msgstr ""
 #. %3$s is replaced by new size (e.g. 1.00 GiB)
 #, c-format
 msgid "Shrink encryption layer device on %1$s from %2$s to %3$s"
-msgstr ""
+msgstr "Samazināt šifrēšanas slāņa ierīci ierīcē %1$s no %2$s līdz %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -3119,7 +3189,7 @@ msgstr ""
 #. %4$s is replaced by new size (e.g. 1.00 GiB)
 #, c-format
 msgid "Shrink logical volume %1$s on volume group %2$s from %3$s to %4$s"
-msgstr ""
+msgstr "Samazināt loģisko sējumu %1$s sējumu grupā %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
@@ -3127,7 +3197,7 @@ msgstr ""
 #. %3$s is replaced by new size (e.g. 1.00 GiB)
 #, c-format
 msgid "Shrink partition %1$s from %2$s to %3$s"
-msgstr ""
+msgstr "Samazināt nodalījumu %1$s no %2$s līdz %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by device name (e.g. /dev/sdb1),
@@ -3135,7 +3205,7 @@ msgstr ""
 #. %3$s is replaced by new size (e.g. 1.00 GiB)
 #, c-format
 msgid "Shrink physical volume on %1$s from %2$s to %3$s"
-msgstr ""
+msgstr "Samazināt fizisko sējumu ierīcē %1$s no %2$s līdz %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -3144,7 +3214,7 @@ msgstr ""
 #. %4$s is replaced by new size (e.g. 1.00 GiB)
 #, c-format
 msgid "Shrink thin logical volume %1$s on volume group %2$s from %3$s to %4$s"
-msgstr ""
+msgstr "Samazināt plāno loģisko sējumu %1$s sējumu grupā %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -3155,6 +3225,7 @@ msgstr ""
 msgid ""
 "Shrink thin pool logical volume %1$s on volume group %2$s from %3$s to %4$s"
 msgstr ""
+"Samazināt plānā pūla loģisko sējumu %1$s sējumu grupā %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sda1),
@@ -3166,6 +3237,8 @@ msgstr ""
 #, c-format
 msgid "Shrinking %1$s of %2$s on %3$s from %4$s to %5$s"
 msgstr ""
+"Samazina ierīci %1$s, kas pieder %2$s datņu sistēmai ierīcē %3$s, no %4$s "
+"līdz %5$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by file system (e.g. ext4),
@@ -3174,7 +3247,7 @@ msgstr ""
 #. %4$s is replaced by new size (e.g. 1.00 GiB)
 #, c-format
 msgid "Shrinking %1$s on %2$s from %3$s to %4$s"
-msgstr ""
+msgstr "Samazina %1$s ierīcē %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
@@ -3182,7 +3255,7 @@ msgstr ""
 #. %3$s is replaced by new size (e.g. 1.00 GiB)
 #, c-format
 msgid "Shrinking encryption layer device on %1$s from %2$s to %3$s"
-msgstr ""
+msgstr "Samazina šifrēšanas slāņa ierīci ierīcē %1$s no %2$s līdz %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -3191,7 +3264,7 @@ msgstr ""
 #. %4$s is replaced by new size (e.g. 1.00 GiB)
 #, c-format
 msgid "Shrinking logical volume %1$s on volume group %2$s from %3$s to %4$s"
-msgstr ""
+msgstr "Samazina loģisko sējumu %1$s sējumu grupā %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by partition name (e.g. /dev/sda1),
@@ -3199,7 +3272,7 @@ msgstr ""
 #. %3$s is replaced by new size (e.g. 1.00 GiB)
 #, c-format
 msgid "Shrinking partition %1$s from %2$s to %3$s"
-msgstr ""
+msgstr "Samazina nodalījumu %1$s no %2$s līdz %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by device name (e.g. /dev/sdb1),
@@ -3207,7 +3280,7 @@ msgstr ""
 #. %3$s is replaced by new size (e.g. 1.00 GiB)
 #, c-format
 msgid "Shrinking physical volume on %1$s from %2$s to %3$s"
-msgstr ""
+msgstr "Samazina fizisko sējumu ierīcē %1$s no %2$s līdz %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -3217,7 +3290,7 @@ msgstr ""
 #, c-format
 msgid ""
 "Shrinking thin logical volume %1$s on volume group %2$s from %3$s to %4$s"
-msgstr ""
+msgstr "Samazina plāno loģisko sējumu %1$s sējumu grupā %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by logical volume name (e.g. root),
@@ -3229,34 +3302,35 @@ msgid ""
 "Shrinking thin pool logical volume %1$s on volume group %2$s from %3$s to "
 "%4$s"
 msgstr ""
+"Samazina plānā pūla loģisko sējumu %1$s sējumu grupā %2$s no %3$s līdz %4$s"
 
 #. TRANSLATORS: name of object
 msgid "Squashfs"
-msgstr ""
+msgstr "Squashfs"
 
 #. TRANSLATORS: name of object
 msgid "Stray Block Device"
-msgstr ""
+msgstr "Savrupa bloka ierīce"
 
 #. TRANSLATORS: name of object
 msgid "Swap"
-msgstr ""
+msgstr "Maiņatmiņa"
 
 #. TRANSLATORS: symbol for "tera" (best keep untranslated)
 msgid "T"
-msgstr ""
+msgstr "T"
 
 #. TRANSLATORS: symbol for "tera bytes" (best keep untranslated)
 msgid "TB"
-msgstr ""
+msgstr "TB"
 
 #. TRANSLATORS: symbol for "tebi bytes" (best keep untranslated)
 msgid "TiB"
-msgstr ""
+msgstr "TiB"
 
 #. TRANSLATORS: name of object
 msgid "UDF"
-msgstr ""
+msgstr "UDF"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the btrfs qgroup id (e.g. 1/0),
@@ -3265,7 +3339,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Unassign qgroup %1$s from qgroup %2$s on %3$s"
-msgstr ""
+msgstr "Atvienot kvotu grupu %1$s no kvotu grupas %2$s ierīcē %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by subvolume path (e.g. var/log),
@@ -3274,7 +3348,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Unassign qgroup of subvolume %1$s from qgroup %2$s on %3$s"
-msgstr ""
+msgstr "Atvienot apakšsējuma %1$s kvotu grupu no kvotu grupas %2$s ierīcē %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the btrfs qgroup id (e.g. 1/0),
@@ -3283,7 +3357,7 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Unassigning qgroup %1$s from qgroup %2$s on %3$s"
-msgstr ""
+msgstr "Atvieno kvotu grupu %1$s no kvotu grupas %2$s ierīcē %3$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by subvolume path (e.g. var/log),
@@ -3292,11 +3366,11 @@ msgstr ""
 #. and /dev/sdb2 (2.00 GiB))
 #, c-format
 msgid "Unassigning qgroup of subvolume %1$s from qgroup %2$s on %3$s"
-msgstr ""
+msgstr "Atvieno apakšsējuma %1$s kvotu grupu no kvotu grupas %2$s ierīcē %3$s"
 
 #. TRANSLATORS: name of partition type
 msgid "Unknown"
-msgstr ""
+msgstr "Nezināms"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by one or more device names (e.g /dev/sda1 (1.00 GiB)
@@ -3304,14 +3378,14 @@ msgstr ""
 #. %2$s is replaced by the mount point (e.g. /home)
 #, c-format
 msgid "Unmount %1$s at %2$s"
-msgstr ""
+msgstr "Atmontēt %1$s vietā %2$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the nfs name (e.g. 99.99.00.00:path),
 #. %2$s is replaced with the mount point (e.g. /home)
 #, c-format
 msgid "Unmount NFS %1$s at %2$s"
-msgstr ""
+msgstr "Atmontēt NFS %1$s vietā %2$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the names of the devices with sizes (e.g. /dev/sda1
@@ -3319,7 +3393,7 @@ msgstr ""
 #. %2$s is replaced with the mount point (e.g. /home)
 #, c-format
 msgid "Unmount file system btrfs on %1$s at %2$s"
-msgstr ""
+msgstr "Atmontēt btrfs datņu sistēmu ierīcē %1$s vietā %2$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the subvolume path (e.g. home),
@@ -3328,13 +3402,13 @@ msgstr ""
 #. %3$s is replaced by the mount point (e.g. /home)
 #, c-format
 msgid "Unmount subvolume %1$s on %2$s at %3$s"
-msgstr ""
+msgstr "Atmontēt apakšsējumu %1$s ierīcē %2$s vietā %3$s"
 
 #. TRANSLATORS:
 #. %1$s is replaced with the mount point (e.g. /tmp)
 #, c-format
 msgid "Unmount tmpfs at %1$s"
-msgstr ""
+msgstr "Atmontēt tmpfs vietā %1$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by one or more device names (e.g /dev/sda1 (1.00 GiB)
@@ -3342,7 +3416,7 @@ msgstr ""
 #. %2$s is replaced by the mount point (e.g. /home)
 #, c-format
 msgid "Unmounting %1$s at %2$s"
-msgstr ""
+msgstr "Atmontē %1$s vietā %2$s"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the subvolume path (e.g. home),
@@ -3351,7 +3425,7 @@ msgstr ""
 #. %3$s is replaced by the mount point (e.g. /home)
 #, c-format
 msgid "Unmounting subvolume %1$s on %2$s at %3$s"
-msgstr ""
+msgstr "Atmontē apakšsējumu %1$s ierīcē %2$s vietā %3$s"
 
 #. TRANSLATORS: displayed before action,
 #. %1$s is replaced by the mount point (e.g. /home),
@@ -3359,7 +3433,7 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Update mount point %1$s of %2$s in /etc/fstab"
-msgstr ""
+msgstr "Atjaunināt %2$s montēšanas punktu %1$s datnē /etc/fstab"
 
 #. TRANSLATORS: displayed during action,
 #. %1$s is replaced by the mount point (e.g. /home),
@@ -3367,32 +3441,32 @@ msgstr ""
 #. and /dev/sdb2 (1.00 GiB))
 #, c-format
 msgid "Updating mount point %1$s of %2$s in /etc/fstab"
-msgstr ""
+msgstr "Atjaunina %2$s montēšanas punktu %1$s datnē /etc/fstab"
 
 #. TRANSLATORS: name of object
 msgid "VFAT"
-msgstr ""
+msgstr "VFAT"
 
 #. TRANSLATORS: name of partition type
 msgid "Windows Data Partition"
-msgstr ""
+msgstr "Windows datu nodalījums"
 
 #. TRANSLATORS: name of object
 msgid "XFS"
-msgstr ""
+msgstr "XFS"
 
 #. TRANSLATORS: name of a filesystem object in the storage devicegraph
 msgid "exFAT"
-msgstr ""
+msgstr "exFAT"
 
 #. TRANSLATORS: symbol for "kilo" (best keep untranslated)
 msgid "k"
-msgstr ""
+msgstr "k"
 
 #. TRANSLATORS: symbol for "kilo bytes" (best keep untranslated)
 msgid "kB"
-msgstr ""
+msgstr "kB"
 
 #. TRANSLATORS: name of object
 msgid "tmpfs"
-msgstr ""
+msgstr "tmpfs"
